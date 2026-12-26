@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="IdentityStoreTest[jvm]" tests="15" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:24:59.103Z" hostname="Srikants-MacBook-Air.local" time="0.033">
+  <properties/>
+  <testcase name="overlapping_links_merge_into_one_identity[jvm]" classname="fyi.nearly.core.ble.IdentityStoreTest" time="0.005"/>
+  <testcase name="the_id_is_stable_as_more_addresses_are_added[jvm]" classname="fyi.nearly.core.ble.IdentityStoreTest" time="0.001"/>
+  <testcase name="seen_keeps_an_identity_alive_past_the_ttl[jvm]" classname="fyi.nearly.core.ble.IdentityStoreTest" time="0.009"/>
+  <testcase name="a_matching_probe_key_re_identifies_a_rotated_device[jvm]" classname="fyi.nearly.core.ble.IdentityStoreTest" time="0.005"/>
+  <testcase name="unknown_address_has_no_identity[jvm]" classname="fyi.nearly.core.ble.IdentityStoreTest" time="0.0"/>
+  <testcase name="survives_a_new_instance_on_the_same_store[jvm]" classname="fyi.nearly.core.ble.IdentityStoreTest" time="0.001"/>
+  <testcase name="expires_after_the_ttl[jvm]" classname="fyi.nearly.core.ble.IdentityStoreTest" time="0.001"/>
+  <testcase name="battery_telemetry_re_identifies_a_serial_less_device[jvm]" classname="fyi.nearly.core.ble.IdentityStoreTest" time="0.001"/>
+  <testcase name="first_seen_is_recorded_and_preserved_while_last_seen_refreshes_the_ttl[jvm]" classname="fyi.nearly.core.ble.IdentityStoreTest" time="0.001"/>
+  <testcase name="a_probe_result_carries_across_a_later_rotation_merge[jvm]" classname="fyi.nearly.core.ble.IdentityStoreTest" time="0.0"/>
+  <testcase name="linked_addresses_resolve_to_one_identity[jvm]" classname="fyi.nearly.core.ble.IdentityStoreTest" time="0.0"/>
+  <testcase name="a_non_connectable_probe_still_marks_it_probed[jvm]" classname="fyi.nearly.core.ble.IdentityStoreTest" time="0.0"/>
+  <testcase name="a_single_stable_address_is_its_own_identity[jvm]" classname="fyi.nearly.core.ble.IdentityStoreTest" time="0.001"/>
+  <testcase name="a_probe_is_cached_with_its_detail_and_not_repeated[jvm]" classname="fyi.nearly.core.ble.IdentityStoreTest" time="0.001"/>
+  <testcase name="battery_telemetry_does_not_merge_a_big_drop_or_a_different_model[jvm]" classname="fyi.nearly.core.ble.IdentityStoreTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,59 @@
+nearly verandert je telefoon in een warm/koud-aanwijzer die je rechtstreeks naar je
+verloren Bluetooth-spullen leidt — sleutels met een tag, oortjes, een horloge, een
+speaker, je auto, vrijwel alles wat Bluetooth uitzendt.
+
+Geen kaart, geen account, geen installatie. Kies gewoon het apparaat en volg het gevoel.
+
+HOE HET WERKT
+1. Kalibreren — houd de telefoon plat tegen je borst. Je lichaam schermt het signaal
+   van achteren af, waardoor het richtinggevoelig wordt.
+2. Zwenken & lopen — draai langzaam tot het het warmst is, loop dan vooruit. Een grote
+   pijl en een warm/koud-kleur leiden elke stap.
+3. Lokaliseren — van dichtbij viert nearly het moment waarop je het vindt.
+
+WAT HET GOED MAAKT
+• Richting via signaal — een kompas-en-signaal-aanwijzer, geen vaag radarbeeld.
+• Een spoor op het scherm van waar je hebt gezocht, gekleurd naar signaalsterkte.
+• „Warmer deze kant op" — als je afdwaalt, wijst het je terug naar het sterkste punt.
+• Vertelt je wanneer het veld schoon of verstoord is en wanneer er geen signaal is.
+• Optioneel geluid + trilling die sneller pulseert naarmate je dichterbij komt.
+
+KEN JE APPARATEN
+Tik op een apparaat in de buurt om het paneel te openen: live signaal, vast of wisselend (privé) Bluetooth-adres, en hoe lang geleden je het voor het eerst zag.
+• Hernoem een apparaat — de naam blijft ook als het id wisselt.
+• „Dit apparaat volgen" — nearly houdt het in de gaten en waarschuwt je zolang het in bereik is.
+• „Achtergelaten-melding" — koppel een ding (een tag aan je sleutels, een
+  tas, oortjes, zelfs je telefoon) en nearly trilt wanneer het buiten Bluetooth-
+  bereik glipt — en weer wanneer het terug is — zodat je het merkt voor je
+  zonder vertrekt. Werkt op de achtergrond.
+• Een wisselend id wordt weer tot één apparaat samengevoegd, zodat geschiedenis en namen niet resetten. Op het apparaat — jij kiest hoe lang een apparaat wordt onthouden.
+
+WORD JE GEVOLGD?
+Tik op „Word je gevolgd?" om te scannen op ongewenste trackers die met je meereizen —
+een AirTag, Tile, SmartTag of Find My-baken dat iemand in je tas, jas of auto kan
+hebben gestopt. nearly ziet ook de truc die anderen missen: een tracker die zijn
+Bluetooth-ID wisselt om anoniem te blijven, verraadt zich door telkens weer op
+dezelfde korte afstand op te duiken — juist de niet-correlatie is de correlatie. En
+omdat nearly een zoeker is, waarschuwt het niet alleen — het brengt je erheen.
+• Onthouden tussen sessies — een tag die urenlang blijft opduiken (en, als je
+  grove locatie toestaat, op verschillende plekken) wordt gemarkeerd.
+• Op de achtergrond bewaken — laat nearly ook gesloten een oogje in het zeil houden
+  en je waarschuwen, op een accuvriendelijk schema.
+• Gevoeligheid — Ontspannen, Gebalanceerd of Streng, om af te stellen hoe gretig
+  het markeert.
+Alleen op het apparaat — niets verlaat je telefoon — en je kunt het op elk moment
+helemaal uitzetten.
+Let op: trackerdetectie is nieuw en nog niet breed in de praktijk getest. Het kan een echte tracker missen (vals negatief) of een onschuldig apparaat markeren (vals positief) — zie het als een nuttig signaal, geen garantie, en vertrouw voor je veiligheid niet alleen hierop.
+
+PRIVÉ VAN ONTWERP
+Geen accounts. Geen advertenties. Geen analyse. Geen gegevensverzameling. Alles
+gebeurt op je apparaat — je Bluetooth-scans en bewegingen verlaten nooit de telefoon.
+Locatie staat standaard uit; zet je het aan, dan blijft het grof en op het apparaat,
+en wordt het alleen gebruikt om te tellen op hoeveel verschillende plekken een tracker
+je volgt.
+nearly is gratis en open source: https://github.com/fentas/nearly.fyi
+
+GOED OM TE WETEN
+nearly vindt dingen binnen Bluetooth-bereik (ongeveer een kamer, een verdieping of een
+parkeerplaats). Het is geen GPS-/cloudtracker — het kan een tag niet door de stad heen
+lokaliseren zoals een Find My-netwerk. Het leidt je het laatste stuk, via het signaal.

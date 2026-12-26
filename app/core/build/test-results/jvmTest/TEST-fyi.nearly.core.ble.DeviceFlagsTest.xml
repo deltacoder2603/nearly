@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="DeviceFlagsTest[jvm]" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:24:58.951Z" hostname="Srikants-MacBook-Air.local" time="0.004">
+  <properties/>
+  <testcase name="empty_by_default[jvm]" classname="fyi.nearly.core.ble.DeviceFlagsTest" time="0.002"/>
+  <testcase name="survives_a_new_instance_on_the_same_store[jvm]" classname="fyi.nearly.core.ble.DeviceFlagsTest" time="0.001"/>
+  <testcase name="caps_newest_wins[jvm]" classname="fyi.nearly.core.ble.DeviceFlagsTest" time="0.0"/>
+  <testcase name="toggle_adds_then_removes[jvm]" classname="fyi.nearly.core.ble.DeviceFlagsTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

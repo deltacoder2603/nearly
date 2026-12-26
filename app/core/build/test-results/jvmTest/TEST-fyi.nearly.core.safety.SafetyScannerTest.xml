@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="SafetyScannerTest[jvm]" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:24:59.267Z" hostname="Srikants-MacBook-Air.local" time="0.289">
+  <properties/>
+  <testcase name="unmute_re_flags_a_previously_muted_address[jvm]" classname="fyi.nearly.core.safety.SafetyScannerTest" time="0.169"/>
+  <testcase name="a_crowd_of_uncorrelated_strangers_never_warns[jvm]" classname="fyi.nearly.core.safety.SafetyScannerTest" time="0.054"/>
+  <testcase name="following_airtag_escalates_to_alert[jvm]" classname="fyi.nearly.core.safety.SafetyScannerTest" time="0.007"/>
+  <testcase name="rotating_anonymous_churn_warns[jvm]" classname="fyi.nearly.core.safety.SafetyScannerTest" time="0.017"/>
+  <testcase name="a_persistent_alert_surfaces_through_the_whole_flow[jvm]" classname="fyi.nearly.core.safety.SafetyScannerTest" time="0.01"/>
+  <testcase name="far_device_never_alerts[jvm]" classname="fyi.nearly.core.safety.SafetyScannerTest" time="0.002"/>
+  <testcase name="diverse_contexts_promote_a_brief_sighting[jvm]" classname="fyi.nearly.core.safety.SafetyScannerTest" time="0.003"/>
+  <testcase name="cross_session_history_promotes_a_brief_sighting[jvm]" classname="fyi.nearly.core.safety.SafetyScannerTest" time="0.003"/>
+  <testcase name="history_disabled_does_not_promote[jvm]" classname="fyi.nearly.core.safety.SafetyScannerTest" time="0.004"/>
+  <testcase name="marking_mine_silences_that_address[jvm]" classname="fyi.nearly.core.safety.SafetyScannerTest" time="0.002"/>
+  <testcase name="multiple_places_promote_a_brief_sighting[jvm]" classname="fyi.nearly.core.safety.SafetyScannerTest" time="0.002"/>
+  <testcase name="muting_one_tag_still_flags_a_different_one[jvm]" classname="fyi.nearly.core.safety.SafetyScannerTest" time="0.004"/>
+  <testcase name="routine_single_context_recurrence_is_not_promoted[jvm]" classname="fyi.nearly.core.safety.SafetyScannerTest" time="0.005"/>
+  <testcase name="brief_separated_tile_warns[jvm]" classname="fyi.nearly.core.safety.SafetyScannerTest" time="0.005"/>
+  <testcase name="no_persistent_alert_without_rotation_age_or_when_muted[jvm]" classname="fyi.nearly.core.safety.SafetyScannerTest" time="0.001"/>
+  <testcase name="persistent_alert_fires_for_a_re_linked_rotating_identity[jvm]" classname="fyi.nearly.core.safety.SafetyScannerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

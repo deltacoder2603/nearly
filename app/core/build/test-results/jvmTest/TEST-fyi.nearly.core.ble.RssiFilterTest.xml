@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="RssiFilterTest[jvm]" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:24:59.171Z" hostname="Srikants-MacBook-Air.local" time="0.03">
+  <properties/>
+  <testcase name="deltaIsZeroUntilTwoSamples[jvm]" classname="fyi.nearly.core.ble.RssiFilterTest" time="0.009"/>
+  <testcase name="rejectsInvalidAlpha[jvm]" classname="fyi.nearly.core.ble.RssiFilterTest" time="0.018"/>
+  <testcase name="alphaOneTracksRawExactly[jvm]" classname="fyi.nearly.core.ble.RssiFilterTest" time="0.001"/>
+  <testcase name="firstSampleSeedsAverage[jvm]" classname="fyi.nearly.core.ble.RssiFilterTest" time="0.001"/>
+  <testcase name="resetClearsState[jvm]" classname="fyi.nearly.core.ble.RssiFilterTest" time="0.0"/>
+  <testcase name="emaMovesTowardNewSamplesByAlpha[jvm]" classname="fyi.nearly.core.ble.RssiFilterTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="HapticCadenceTest[jvm]" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:25:05.949Z" hostname="Srikants-MacBook-Air.local" time="0.014">
+  <properties/>
+  <testcase name="ticks_get_faster_as_you_get_closer[jvm]" classname="fyi.nearly.core.spatial.HapticCadenceTest" time="0.01"/>
+  <testcase name="silent_when_there_is_no_useful_signal[jvm]" classname="fyi.nearly.core.spatial.HapticCadenceTest" time="0.0"/>
+  <testcase name="interval_stays_within_bounds[jvm]" classname="fyi.nearly.core.spatial.HapticCadenceTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

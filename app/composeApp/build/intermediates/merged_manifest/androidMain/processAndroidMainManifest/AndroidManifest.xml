@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="fyi.nearly.shared" >
+
+    <uses-sdk android:minSdkVersion="26" />
+    <!--
+     Library components, merged into the host app (:androidApp). Absolute class
+         names because this module's namespace (fyi.nearly.shared) differs from the
+         classes' package (fyi.nearly). Permissions + the launcher Activity live in
+         the app manifest.
+    -->
+    <application>
+
+        <!-- Captures the app context for background-scan plumbing. -->
+        <provider
+            android:name="fyi.nearly.NearlyAppInitProvider"
+            android:authorities="${applicationId}.nearlyappinit"
+            android:exported="false" />
+
+        <!-- Keeps a safety scan alive off-screen (passive advertisement scan only). -->
+        <service
+            android:name="fyi.nearly.BackgroundScanService"
+            android:exported="false"
+            android:foregroundServiceType="connectedDevice" />
+
+        <!-- Re-arms the off-screen watches after a reboot if a device is tethered/flagged. -->
+        <receiver
+            android:name="fyi.nearly.BootReceiver"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+    </application>
+
+</manifest>

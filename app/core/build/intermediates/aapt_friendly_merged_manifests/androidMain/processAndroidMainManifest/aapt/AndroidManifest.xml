@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="fyi.nearly.core" >
+
+    <uses-sdk android:minSdkVersion="26" />
+
+    <application>
+
+        <!-- Captures the application context for the BLE layer at startup. -->
+        <provider
+            android:name="fyi.nearly.core.ble.NearlyContextProvider"
+            android:authorities="dollar_openBracket_applicationId_closeBracket.nearlycontext"
+            android:exported="false"
+            android:initOrder="100" />
+    </application>
+
+</manifest>

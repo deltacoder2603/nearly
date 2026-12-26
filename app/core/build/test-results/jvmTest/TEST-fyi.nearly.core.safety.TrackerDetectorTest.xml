@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="TrackerDetectorTest[jvm]" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:24:59.619Z" hostname="Srikants-MacBook-Air.local" time="0.039">
+  <properties/>
+  <testcase name="rotating_anonymous_churn_that_stays_close_is_flagged[jvm]" classname="fyi.nearly.core.safety.TrackerDetectorTest" time="0.002"/>
+  <testcase name="rapid_rotation_inside_a_single_bucket_still_trips[jvm]" classname="fyi.nearly.core.safety.TrackerDetectorTest" time="0.001"/>
+  <testcase name="a_contested_lineage_does_not_alert[jvm]" classname="fyi.nearly.core.safety.TrackerDetectorTest" time="0.0"/>
+  <testcase name="rotation_needs_a_correlator_at_all[jvm]" classname="fyi.nearly.core.safety.TrackerDetectorTest" time="0.001"/>
+  <testcase name="a_separated_findmy_close_for_minutes_escalates_to_following[jvm]" classname="fyi.nearly.core.safety.TrackerDetectorTest" time="0.009"/>
+  <testcase name="a_separated_findmy_present_past_nearby_but_under_following_is_a_warning[jvm]" classname="fyi.nearly.core.safety.TrackerDetectorTest" time="0.003"/>
+  <testcase name="a_few_distinct_passers_by_do_not_trip_the_rotation_heuristic[jvm]" classname="fyi.nearly.core.safety.TrackerDetectorTest" time="0.001"/>
+  <testcase name="a_brief_separated_tracker_is_a_warning_not_an_alert[jvm]" classname="fyi.nearly.core.safety.TrackerDetectorTest" time="0.0"/>
+  <testcase name="far_devices_are_ignored[jvm]" classname="fyi.nearly.core.safety.TrackerDetectorTest" time="0.002"/>
+  <testcase name="a_crowd_of_uncorrelated_rotating_strangers_is_not_a_tracker[jvm]" classname="fyi.nearly.core.safety.TrackerDetectorTest" time="0.009"/>
+  <testcase name="one_stable_nearby_device_is_not_a_tracker[jvm]" classname="fyi.nearly.core.safety.TrackerDetectorTest" time="0.002"/>
+  <testcase name="a_low_confidence_lineage_does_not_alert[jvm]" classname="fyi.nearly.core.safety.TrackerDetectorTest" time="0.001"/>
+  <testcase name="churn_of_non_private_addresses_does_not_trip_the_rotation_heuristic[jvm]" classname="fyi.nearly.core.safety.TrackerDetectorTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

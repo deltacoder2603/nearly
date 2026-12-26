@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="SpatialGuidanceTest[jvm]" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:25:05.989Z" hostname="Srikants-MacBook-Air.local" time="0.002">
+  <properties/>
+  <testcase name="facing_north_target_east_says_turn_right[jvm]" classname="fyi.nearly.core.spatial.SpatialGuidanceTest" time="0.001"/>
+  <testcase name="target_to_the_left_says_turn_left[jvm]" classname="fyi.nearly.core.spatial.SpatialGuidanceTest" time="0.0"/>
+  <testcase name="null_without_confidence_or_heading[jvm]" classname="fyi.nearly.core.spatial.SpatialGuidanceTest" time="0.0"/>
+  <testcase name="floor_hint_reads_up_down_or_nothing[jvm]" classname="fyi.nearly.core.spatial.SpatialGuidanceTest" time="0.001"/>
+  <testcase name="guides_toward_the_signal_before_a_fix_exists[jvm]" classname="fyi.nearly.core.spatial.SpatialGuidanceTest" time="0.0"/>
+  <testcase name="small_angle_says_straight_ahead[jvm]" classname="fyi.nearly.core.spatial.SpatialGuidanceTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

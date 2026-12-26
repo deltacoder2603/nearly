@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+/* Brand tokens (see ../../design/tokens.md) exposed as Tailwind theme values. */
+@theme {
+  --color-mist: #eef2f6;  /* page background — flips dark */
+  --color-ink: #27313b;   /* text & borders — flips light */
+  --color-cream: #f4f5f0; /* light text on coloured fills — stays light */
+  --color-card: #f4f5f0;  /* elevated surface — flips dark */
+  --color-pink: #fab1b7;
+  --color-blue: #5f90c3;
+  --font-display: "Inter", "SF Pro Display", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  font-family: var(--font-display);
+  color-scheme: light;
+}
+
+/* Dark theme: flip the page / text / surface tokens and every bg-mist · text-ink
+   · bg-card utility follows automatically. Follow the OS by default; the `.light`
+   / `.dark` class on <html> (set by the toggle) overrides it. */
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    color-scheme: dark;
+    --color-mist: #14181d;
+    --color-ink: #e7ebef;
+    --color-card: #1e242b;
+  }
+}
+:root.dark {
+  color-scheme: dark;
+  --color-mist: #14181d;
+  --color-ink: #e7ebef;
+  --color-card: #1e242b;
+}
+
+@layer components {
+  .step {
+    @apply relative overflow-hidden rounded-[24px] bg-card p-7 text-left shadow-sm;
+  }
+  .step::before {
+    content: "";
+    @apply absolute inset-x-0 top-0 h-1.5;
+    background: linear-gradient(90deg, var(--from), var(--to));
+  }
+  .step-no {
+    @apply inline-flex h-9 w-9 items-center justify-center rounded-full text-sm font-bold text-ink;
+    background: linear-gradient(135deg, var(--from), var(--to));
+  }
+  .step-title {
+    @apply mt-4 font-display text-xl font-semibold tracking-tight;
+  }
+  .step-body {
+    @apply mt-2 text-sm leading-relaxed text-ink/70;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center rounded-full bg-blue px-6 py-3 font-medium text-cream shadow-sm transition hover:brightness-105 active:scale-[0.98];
+  }
+  .btn-ghost {
+    @apply inline-flex items-center rounded-full border border-ink/15 px-6 py-3 font-medium text-ink transition hover:bg-ink/5 active:scale-[0.98];
+  }
+
+  .feature {
+    @apply flex flex-col items-start rounded-[24px] bg-card p-6 text-left shadow-sm transition hover:-translate-y-0.5 hover:shadow-md active:scale-[0.99];
+  }
+  .feature-icon {
+    @apply text-2xl;
+  }
+  .feature-title {
+    @apply mt-3 font-display text-lg font-semibold tracking-tight;
+  }
+  .feature-body {
+    @apply mt-1.5 text-sm leading-relaxed text-ink/70;
+  }
+
+  .donate-card {
+    @apply flex flex-col items-start rounded-2xl border border-ink/10 bg-mist px-5 py-4 text-left transition hover:border-blue hover:bg-card active:scale-[0.99];
+  }
+  .donate-card-title {
+    @apply font-semibold text-ink;
+  }
+  .donate-card-note {
+    @apply mt-0.5 text-xs text-ink/55;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}

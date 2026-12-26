@@ -1,0 +1,648 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:2:1-54:12
+INJECTED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:2:1-54:12
+INJECTED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:2:1-54:12
+INJECTED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:2:1-54:12
+MERGED from [:composeApp] /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:2:1-36:12
+MERGED from [:core] /Users/srikantpandey/Personal/blep.fyi/app/core/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:2:1-17:12
+MERGED from [com.google.android.gms:play-services-wearable:18.2.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/38e925dccfdc42bcd32fb893e464ea23/transformed/play-services-wearable-18.2.0/AndroidManifest.xml:2:1-8:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/ade66a869a3cc8dffb0b0f6711db69a9/transformed/play-services-base-18.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/6edd1ab2c1b4fa3c88757944682f0baa/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/0bfe1216038b8bc35083945019d64966/transformed/play-services-basement-18.4.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.fragment:fragment:1.1.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/b2de02435125a1ea4efdcbd94fbed4a9/transformed/fragment-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.11.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/f6382444dbe28655f53d8c3f818ae44a/transformed/library-release/AndroidManifest.xml:2:1-16:12
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/69ebd62857b010999ef0f50fece4bbad/transformed/navigationevent/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/fb14c1a3fb9dd1f607220773db37c028/transformed/navigationevent-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/def8451bd864bcf62188c9ffb48e3e9f/transformed/material3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-ripple-android:1.9.3] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/69c7b38b25010a4edfd00b6734d1de4b/transformed/material-ripple/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/f4b3804839e3fc30037e51c5577ba894/transformed/animation-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/811fcbe40296a990fcd697867f173582/transformed/animation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7f30763d17c32d9990e5f221d457f383/transformed/foundation-layout/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4d2a2e3c7c1b1142d1bd4f3a6a1e060c/transformed/foundation/AndroidManifest.xml:2:1-7:12
+MERGED from [org.jetbrains.compose.ui:ui-backhandler-android:1.9.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a929a20d367e9eaac59ddac40cdc3bf2/transformed/ui-backhandler-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/721c14f9eb518d4891558bbc4c869928/transformed/ui-unit/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4156b573e5c975804ac0b73c530505e2/transformed/ui-geometry/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/dc1d5874a101cde77550f6408119ffb1/transformed/ui-graphics/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/b2946563e9697e186f446a381f65a7df/transformed/ui-util/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7830fd875d854e99fba61d2a5a5b732b/transformed/ui-text/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/8816c6def610fe5f47068d4045bd9e44/transformed/ui-tooling-preview/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/e79e1f6d686191a24b506e09ecbb4a71/transformed/ui/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.13.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/3c4d389a621a81911fade98eb48ebc8c/transformed/activity-ktx-1.13.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.13.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/b9acd695de6ac7d608a5cae769a7bbb4/transformed/activity-1.13.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.13.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/6d04bdfaca52c56eeabc12cdbefb1836/transformed/activity-compose-1.13.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/0b2a198eb2fdd07e0564cf732d959d56/transformed/runtime-annotation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/b921b8c9fb6d275c58b9721143b99bc3/transformed/runtime-retain/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.work:work-runtime-ktx:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a7aef9bf5d1619af63e7ce0eca7e84f2/transformed/work-runtime-ktx-2.11.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:17:1-83:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/d19e55e3fa22b34b2ad3abc0ec010643/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.18.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7c564ea7e6244635ee9f1f2019442e96/transformed/core-ktx-1.18.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/1b081fe567998869982b08f9162c9036/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.6.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4daec54f70e03f0c28b5325460947021/transformed/transition-1.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.window:window-core-android:1.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/2d6e96c53a6b1694fb603fa767deb722/transformed/window-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.window:window:1.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a000bf276c04fb3a430f1fa7f01b1e42/transformed/window-1.5.0/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/bbca3ce8429ea0d46e7d84a7b2d8278e/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/18582defb80d0c0652ff5045627d9551/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7dc7eaf020888a36075a4a070999e336/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/d7729445909647c500b5b2b3a775a424/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/c605a69ce88210da1fad54bcade61040/transformed/emoji2-1.4.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/bbf4d86e2028f6af4a45e2b638b72754/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/53e2c7770bbb0c08c67fa2fa9b137ecf/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.18.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4902e6182a1402a7b8196a483a4c8a9a/transformed/core-1.18.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/bc2b01f7a45a59c04dc33a8fcec85027/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/ebbfc0420b13adca722d8d03fc4f87b6/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/8a886e91e69e084d773e16b03e8a0827/transformed/lifecycle-livedata-core-ktx-2.10.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/11a714004f87fac0a476dc50f2d5b11d/transformed/lifecycle-runtime/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/0c36ba1e67ffe0db666ccabe6d5926ea/transformed/lifecycle-viewmodel-ktx-2.10.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/8a0b30ad3feb6440cc697d11adea433a/transformed/lifecycle-service-2.10.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/32036693a201fef45b9cea72497f4dd6/transformed/lifecycle-livedata-core-2.10.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a5c6ce7f07f6df5a5acad5dced69c89d/transformed/lifecycle-livedata-2.10.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/6003cf9bd600c273442247df806e684d/transformed/lifecycle-runtime-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/798c2800df338c6b2f25f34199c097d1/transformed/lifecycle-viewmodel-2.10.0/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/131002f1a7a10d84253a2b6279fe3ff3/transformed/lifecycle-viewmodel/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/2620711188a32a6742af8e1945ae4a17/transformed/lifecycle-viewmodel-savedstate/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/b6a935421beb5c836fa0c31f6bce2e36/transformed/savedstate/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7287a22cae3c3dfc89c7f9fd356460ea/transformed/savedstate-ktx-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a6c9233ebc6b3b5e4c5fc1651285ce88/transformed/savedstate-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/07a5abd934a9a0e08aafa00f7bed0b39/transformed/runtime/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/533ab26324a729d802625e567a4f99ca/transformed/runtime-saveable/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime-android:2.7.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/5a736e614520b97db0a663591524988a/transformed/room-runtime-release/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/062d594a2affc619b90ff0bd6294e838/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/2b315f9272c3f73699f62d0395874206/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/5b1c6bc1084dc9983eca648e0c73d263/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/df25084ac6a55281e22eb09d9a4e7fd0/transformed/tracing-ktx-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing:1.2.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7c122db65fc064ceed9c86427f302cb1/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7dd440eb1dd9a3af7eb3e8f8e3cb2bfa/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/551cb497a08aff08ae938e8874dcab9b/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/09a17251355e2b99e93422f59aad8461/transformed/sqlite-framework-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-android:2.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/582208000d947542aa12626d0b7a5272/transformed/sqlite-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/304cb2685bc9288da90e267e1b84027c/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/9aae8769f2fd184536e29c1733d27f37/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/d92a77ce89f121f7c3452fed0f1d7fba/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/b8bba7077488f0ceab0dce876cc0bb6c/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.BLUETOOTH_SCAN
+ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:5:5-7:58
+	android:usesPermissionFlags
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:7:9-55
+	android:name
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:6:9-57
+uses-permission#android.permission.BLUETOOTH_CONNECT
+ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:8:5-76
+	android:name
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:8:22-73
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:10:5-81
+MERGED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:25:5-81
+MERGED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:25:5-81
+	android:name
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:10:22-78
+uses-permission#android.permission.BLUETOOTH
+ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:13:5-95
+	android:maxSdkVersion
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:13:66-92
+	android:name
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:13:22-65
+uses-permission#android.permission.BLUETOOTH_ADMIN
+ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:14:5-101
+	android:maxSdkVersion
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:14:72-98
+	android:name
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:14:22-71
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:15:5-17:38
+	android:maxSdkVersion
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:17:9-35
+	android:name
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:16:9-63
+uses-permission#android.permission.VIBRATE
+ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:20:5-66
+	android:name
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:20:22-63
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:24:5-81
+	android:name
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:24:22-78
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:27:5-77
+	android:name
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:27:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:28:5-77
+MERGED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:26:5-77
+MERGED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:26:5-77
+	android:name
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:28:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE
+ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:29:5-94
+	android:name
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:29:22-91
+uses-feature#android.hardware.bluetooth_le
+ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:31:5-90
+	android:required
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:31:64-87
+	android:name
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:31:19-63
+application
+ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:33:5-53:19
+INJECTED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:33:5-53:19
+MERGED from [:composeApp] /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:12:5-34:19
+MERGED from [:composeApp] /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:12:5-34:19
+MERGED from [:core] /Users/srikantpandey/Personal/blep.fyi/app/core/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:7:5-15:19
+MERGED from [:core] /Users/srikantpandey/Personal/blep.fyi/app/core/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:7:5-15:19
+MERGED from [com.google.android.gms:play-services-wearable:18.2.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/38e925dccfdc42bcd32fb893e464ea23/transformed/play-services-wearable-18.2.0/AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-wearable:18.2.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/38e925dccfdc42bcd32fb893e464ea23/transformed/play-services-wearable-18.2.0/AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/ade66a869a3cc8dffb0b0f6711db69a9/transformed/play-services-base-18.5.0/AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/ade66a869a3cc8dffb0b0f6711db69a9/transformed/play-services-base-18.5.0/AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/6edd1ab2c1b4fa3c88757944682f0baa/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/6edd1ab2c1b4fa3c88757944682f0baa/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/0bfe1216038b8bc35083945019d64966/transformed/play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/0bfe1216038b8bc35083945019d64966/transformed/play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.11.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/f6382444dbe28655f53d8c3f818ae44a/transformed/library-release/AndroidManifest.xml:7:5-14:19
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.11.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/f6382444dbe28655f53d8c3f818ae44a/transformed/library-release/AndroidManifest.xml:7:5-14:19
+MERGED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:28:5-81:19
+MERGED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:28:5-81:19
+MERGED from [androidx.window:window:1.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a000bf276c04fb3a430f1fa7f01b1e42/transformed/window-1.5.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.window:window:1.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a000bf276c04fb3a430f1fa7f01b1e42/transformed/window-1.5.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/c605a69ce88210da1fad54bcade61040/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/c605a69ce88210da1fad54bcade61040/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.18.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4902e6182a1402a7b8196a483a4c8a9a/transformed/core-1.18.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.18.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4902e6182a1402a7b8196a483a4c8a9a/transformed/core-1.18.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/bc2b01f7a45a59c04dc33a8fcec85027/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/bc2b01f7a45a59c04dc33a8fcec85027/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.room:room-runtime-android:2.7.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/5a736e614520b97db0a663591524988a/transformed/room-runtime-release/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime-android:2.7.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/5a736e614520b97db0a663591524988a/transformed/room-runtime-release/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/2b315f9272c3f73699f62d0395874206/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/2b315f9272c3f73699f62d0395874206/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/5b1c6bc1084dc9983eca648e0c73d263/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/5b1c6bc1084dc9983eca648e0c73d263/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.18.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4902e6182a1402a7b8196a483a4c8a9a/transformed/core-1.18.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:38:9-35
+	android:label
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:34:9-41
+	android:roundIcon
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:36:9-48
+	android:icon
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:35:9-43
+	android:theme
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:37:9-44
+activity#fyi.nearly.MainActivity
+ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:42:9-52:20
+	android:launchMode
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:45:13-43
+	android:exported
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:44:13-36
+	android:configChanges
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:46:13-94
+	android:theme
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:47:13-48
+	android:name
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:43:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:48:13-51:29
+action#android.intent.action.MAIN
+ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:49:17-69
+	android:name
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:49:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:50:17-77
+	android:name
+		ADDED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml:50:27-74
+uses-sdk
+INJECTED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml
+INJECTED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml
+MERGED from [:composeApp] /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:5:5-44
+MERGED from [:composeApp] /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:5:5-44
+MERGED from [:core] /Users/srikantpandey/Personal/blep.fyi/app/core/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:5:5-44
+MERGED from [:core] /Users/srikantpandey/Personal/blep.fyi/app/core/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-wearable:18.2.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/38e925dccfdc42bcd32fb893e464ea23/transformed/play-services-wearable-18.2.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-wearable:18.2.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/38e925dccfdc42bcd32fb893e464ea23/transformed/play-services-wearable-18.2.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/ade66a869a3cc8dffb0b0f6711db69a9/transformed/play-services-base-18.5.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/ade66a869a3cc8dffb0b0f6711db69a9/transformed/play-services-base-18.5.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/6edd1ab2c1b4fa3c88757944682f0baa/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/6edd1ab2c1b4fa3c88757944682f0baa/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/0bfe1216038b8bc35083945019d64966/transformed/play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/0bfe1216038b8bc35083945019d64966/transformed/play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [androidx.fragment:fragment:1.1.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/b2de02435125a1ea4efdcbd94fbed4a9/transformed/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/b2de02435125a1ea4efdcbd94fbed4a9/transformed/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.11.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/f6382444dbe28655f53d8c3f818ae44a/transformed/library-release/AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.11.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/f6382444dbe28655f53d8c3f818ae44a/transformed/library-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/69ebd62857b010999ef0f50fece4bbad/transformed/navigationevent/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/69ebd62857b010999ef0f50fece4bbad/transformed/navigationevent/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/fb14c1a3fb9dd1f607220773db37c028/transformed/navigationevent-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/fb14c1a3fb9dd1f607220773db37c028/transformed/navigationevent-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/def8451bd864bcf62188c9ffb48e3e9f/transformed/material3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/def8451bd864bcf62188c9ffb48e3e9f/transformed/material3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.9.3] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/69c7b38b25010a4edfd00b6734d1de4b/transformed/material-ripple/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.9.3] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/69c7b38b25010a4edfd00b6734d1de4b/transformed/material-ripple/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/f4b3804839e3fc30037e51c5577ba894/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/f4b3804839e3fc30037e51c5577ba894/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/811fcbe40296a990fcd697867f173582/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/811fcbe40296a990fcd697867f173582/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7f30763d17c32d9990e5f221d457f383/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7f30763d17c32d9990e5f221d457f383/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4d2a2e3c7c1b1142d1bd4f3a6a1e060c/transformed/foundation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4d2a2e3c7c1b1142d1bd4f3a6a1e060c/transformed/foundation/AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-backhandler-android:1.9.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a929a20d367e9eaac59ddac40cdc3bf2/transformed/ui-backhandler-release/AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-backhandler-android:1.9.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a929a20d367e9eaac59ddac40cdc3bf2/transformed/ui-backhandler-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/721c14f9eb518d4891558bbc4c869928/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/721c14f9eb518d4891558bbc4c869928/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4156b573e5c975804ac0b73c530505e2/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4156b573e5c975804ac0b73c530505e2/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/dc1d5874a101cde77550f6408119ffb1/transformed/ui-graphics/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/dc1d5874a101cde77550f6408119ffb1/transformed/ui-graphics/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/b2946563e9697e186f446a381f65a7df/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/b2946563e9697e186f446a381f65a7df/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7830fd875d854e99fba61d2a5a5b732b/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7830fd875d854e99fba61d2a5a5b732b/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/8816c6def610fe5f47068d4045bd9e44/transformed/ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/8816c6def610fe5f47068d4045bd9e44/transformed/ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/e79e1f6d686191a24b506e09ecbb4a71/transformed/ui/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/e79e1f6d686191a24b506e09ecbb4a71/transformed/ui/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.13.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/3c4d389a621a81911fade98eb48ebc8c/transformed/activity-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.13.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/3c4d389a621a81911fade98eb48ebc8c/transformed/activity-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.13.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/b9acd695de6ac7d608a5cae769a7bbb4/transformed/activity-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.13.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/b9acd695de6ac7d608a5cae769a7bbb4/transformed/activity-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.13.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/6d04bdfaca52c56eeabc12cdbefb1836/transformed/activity-compose-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.13.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/6d04bdfaca52c56eeabc12cdbefb1836/transformed/activity-compose-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/0b2a198eb2fdd07e0564cf732d959d56/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/0b2a198eb2fdd07e0564cf732d959d56/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/b921b8c9fb6d275c58b9721143b99bc3/transformed/runtime-retain/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/b921b8c9fb6d275c58b9721143b99bc3/transformed/runtime-retain/AndroidManifest.xml:5:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a7aef9bf5d1619af63e7ce0eca7e84f2/transformed/work-runtime-ktx-2.11.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a7aef9bf5d1619af63e7ce0eca7e84f2/transformed/work-runtime-ktx-2.11.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/d19e55e3fa22b34b2ad3abc0ec010643/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/d19e55e3fa22b34b2ad3abc0ec010643/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.18.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7c564ea7e6244635ee9f1f2019442e96/transformed/core-ktx-1.18.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.18.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7c564ea7e6244635ee9f1f2019442e96/transformed/core-ktx-1.18.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/1b081fe567998869982b08f9162c9036/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/1b081fe567998869982b08f9162c9036/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.6.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4daec54f70e03f0c28b5325460947021/transformed/transition-1.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.6.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4daec54f70e03f0c28b5325460947021/transformed/transition-1.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window-core-android:1.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/2d6e96c53a6b1694fb603fa767deb722/transformed/window-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window-core-android:1.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/2d6e96c53a6b1694fb603fa767deb722/transformed/window-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window:1.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a000bf276c04fb3a430f1fa7f01b1e42/transformed/window-1.5.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a000bf276c04fb3a430f1fa7f01b1e42/transformed/window-1.5.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/bbca3ce8429ea0d46e7d84a7b2d8278e/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/bbca3ce8429ea0d46e7d84a7b2d8278e/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/18582defb80d0c0652ff5045627d9551/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/18582defb80d0c0652ff5045627d9551/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7dc7eaf020888a36075a4a070999e336/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7dc7eaf020888a36075a4a070999e336/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/d7729445909647c500b5b2b3a775a424/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/d7729445909647c500b5b2b3a775a424/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/c605a69ce88210da1fad54bcade61040/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/c605a69ce88210da1fad54bcade61040/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/bbf4d86e2028f6af4a45e2b638b72754/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/bbf4d86e2028f6af4a45e2b638b72754/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/53e2c7770bbb0c08c67fa2fa9b137ecf/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/53e2c7770bbb0c08c67fa2fa9b137ecf/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.18.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4902e6182a1402a7b8196a483a4c8a9a/transformed/core-1.18.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.18.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4902e6182a1402a7b8196a483a4c8a9a/transformed/core-1.18.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/bc2b01f7a45a59c04dc33a8fcec85027/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/bc2b01f7a45a59c04dc33a8fcec85027/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/ebbfc0420b13adca722d8d03fc4f87b6/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/ebbfc0420b13adca722d8d03fc4f87b6/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/8a886e91e69e084d773e16b03e8a0827/transformed/lifecycle-livedata-core-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/8a886e91e69e084d773e16b03e8a0827/transformed/lifecycle-livedata-core-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/11a714004f87fac0a476dc50f2d5b11d/transformed/lifecycle-runtime/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/11a714004f87fac0a476dc50f2d5b11d/transformed/lifecycle-runtime/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/0c36ba1e67ffe0db666ccabe6d5926ea/transformed/lifecycle-viewmodel-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/0c36ba1e67ffe0db666ccabe6d5926ea/transformed/lifecycle-viewmodel-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/8a0b30ad3feb6440cc697d11adea433a/transformed/lifecycle-service-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/8a0b30ad3feb6440cc697d11adea433a/transformed/lifecycle-service-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/32036693a201fef45b9cea72497f4dd6/transformed/lifecycle-livedata-core-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/32036693a201fef45b9cea72497f4dd6/transformed/lifecycle-livedata-core-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a5c6ce7f07f6df5a5acad5dced69c89d/transformed/lifecycle-livedata-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a5c6ce7f07f6df5a5acad5dced69c89d/transformed/lifecycle-livedata-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/6003cf9bd600c273442247df806e684d/transformed/lifecycle-runtime-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/6003cf9bd600c273442247df806e684d/transformed/lifecycle-runtime-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/798c2800df338c6b2f25f34199c097d1/transformed/lifecycle-viewmodel-2.10.0/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/798c2800df338c6b2f25f34199c097d1/transformed/lifecycle-viewmodel-2.10.0/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/131002f1a7a10d84253a2b6279fe3ff3/transformed/lifecycle-viewmodel/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/131002f1a7a10d84253a2b6279fe3ff3/transformed/lifecycle-viewmodel/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/2620711188a32a6742af8e1945ae4a17/transformed/lifecycle-viewmodel-savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/2620711188a32a6742af8e1945ae4a17/transformed/lifecycle-viewmodel-savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/b6a935421beb5c836fa0c31f6bce2e36/transformed/savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/b6a935421beb5c836fa0c31f6bce2e36/transformed/savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7287a22cae3c3dfc89c7f9fd356460ea/transformed/savedstate-ktx-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7287a22cae3c3dfc89c7f9fd356460ea/transformed/savedstate-ktx-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a6c9233ebc6b3b5e4c5fc1651285ce88/transformed/savedstate-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a6c9233ebc6b3b5e4c5fc1651285ce88/transformed/savedstate-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/07a5abd934a9a0e08aafa00f7bed0b39/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/07a5abd934a9a0e08aafa00f7bed0b39/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/533ab26324a729d802625e567a4f99ca/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/533ab26324a729d802625e567a4f99ca/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime-android:2.7.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/5a736e614520b97db0a663591524988a/transformed/room-runtime-release/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime-android:2.7.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/5a736e614520b97db0a663591524988a/transformed/room-runtime-release/AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/062d594a2affc619b90ff0bd6294e838/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/062d594a2affc619b90ff0bd6294e838/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/2b315f9272c3f73699f62d0395874206/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/2b315f9272c3f73699f62d0395874206/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/5b1c6bc1084dc9983eca648e0c73d263/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/5b1c6bc1084dc9983eca648e0c73d263/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/df25084ac6a55281e22eb09d9a4e7fd0/transformed/tracing-ktx-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/df25084ac6a55281e22eb09d9a4e7fd0/transformed/tracing-ktx-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7c122db65fc064ceed9c86427f302cb1/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7c122db65fc064ceed9c86427f302cb1/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7dd440eb1dd9a3af7eb3e8f8e3cb2bfa/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/7dd440eb1dd9a3af7eb3e8f8e3cb2bfa/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/551cb497a08aff08ae938e8874dcab9b/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/551cb497a08aff08ae938e8874dcab9b/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/09a17251355e2b99e93422f59aad8461/transformed/sqlite-framework-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/09a17251355e2b99e93422f59aad8461/transformed/sqlite-framework-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/582208000d947542aa12626d0b7a5272/transformed/sqlite-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/582208000d947542aa12626d0b7a5272/transformed/sqlite-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/304cb2685bc9288da90e267e1b84027c/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/304cb2685bc9288da90e267e1b84027c/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/9aae8769f2fd184536e29c1733d27f37/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/9aae8769f2fd184536e29c1733d27f37/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/d92a77ce89f121f7c3452fed0f1d7fba/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/d92a77ce89f121f7c3452fed0f1d7fba/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/b8bba7077488f0ceab0dce876cc0bb6c/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/b8bba7077488f0ceab0dce876cc0bb6c/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/AndroidManifest.xml
+provider#fyi.nearly.NearlyAppInitProvider
+ADDED from [:composeApp] /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:15:9-18:40
+	android:authorities
+		ADDED from [:composeApp] /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:17:13-65
+	android:exported
+		ADDED from [:composeApp] /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:18:13-37
+	android:name
+		ADDED from [:composeApp] /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:16:13-60
+service#fyi.nearly.BackgroundScanService
+ADDED from [:composeApp] /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:21:9-24:63
+	android:exported
+		ADDED from [:composeApp] /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:23:13-37
+	android:foregroundServiceType
+		ADDED from [:composeApp] /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:24:13-60
+	android:name
+		ADDED from [:composeApp] /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:22:13-60
+receiver#fyi.nearly.BootReceiver
+ADDED from [:composeApp] /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:27:9-33:20
+	android:exported
+		ADDED from [:composeApp] /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:29:13-36
+	android:name
+		ADDED from [:composeApp] /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:28:13-51
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED
+ADDED from [:composeApp] /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:30:13-32:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from [:composeApp] /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:31:17-79
+	android:name
+		ADDED from [:composeApp] /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:31:25-76
+provider#fyi.nearly.core.ble.NearlyContextProvider
+ADDED from [:core] /Users/srikantpandey/Personal/blep.fyi/app/core/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:10:9-14:39
+	android:authorities
+		ADDED from [:core] /Users/srikantpandey/Personal/blep.fyi/app/core/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:12:13-65
+	android:exported
+		ADDED from [:core] /Users/srikantpandey/Personal/blep.fyi/app/core/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:13:13-37
+	android:initOrder
+		ADDED from [:core] /Users/srikantpandey/Personal/blep.fyi/app/core/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:14:13-36
+	android:name
+		ADDED from [:core] /Users/srikantpandey/Personal/blep.fyi/app/core/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:11:13-69
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/ade66a869a3cc8dffb0b0f6711db69a9/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/ade66a869a3cc8dffb0b0f6711db69a9/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/ade66a869a3cc8dffb0b0f6711db69a9/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/ade66a869a3cc8dffb0b0f6711db69a9/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/0bfe1216038b8bc35083945019d64966/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/0bfe1216038b8bc35083945019d64966/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/0bfe1216038b8bc35083945019d64966/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:20-65
+provider#org.jetbrains.compose.resources.AndroidContextProvider
+ADDED from [org.jetbrains.compose.components:components-resources-android:1.11.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/f6382444dbe28655f53d8c3f818ae44a/transformed/library-release/AndroidManifest.xml:8:9-13:20
+	android:enabled
+		ADDED from [org.jetbrains.compose.components:components-resources-android:1.11.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/f6382444dbe28655f53d8c3f818ae44a/transformed/library-release/AndroidManifest.xml:11:13-35
+	android:authorities
+		ADDED from [org.jetbrains.compose.components:components-resources-android:1.11.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/f6382444dbe28655f53d8c3f818ae44a/transformed/library-release/AndroidManifest.xml:10:13-84
+	android:exported
+		ADDED from [org.jetbrains.compose.components:components-resources-android:1.11.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/f6382444dbe28655f53d8c3f818ae44a/transformed/library-release/AndroidManifest.xml:12:13-37
+	android:name
+		ADDED from [org.jetbrains.compose.components:components-resources-android:1.11.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/f6382444dbe28655f53d8c3f818ae44a/transformed/library-release/AndroidManifest.xml:9:13-82
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:23:5-68
+	android:name
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:23:22-65
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:24:5-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:24:22-76
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:29:9-37:20
+MERGED from [androidx.emoji2:emoji2:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/c605a69ce88210da1fad54bcade61040/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/c605a69ce88210da1fad54bcade61040/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/bc2b01f7a45a59c04dc33a8fcec85027/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/bc2b01f7a45a59c04dc33a8fcec85027/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/2b315f9272c3f73699f62d0395874206/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/2b315f9272c3f73699f62d0395874206/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:33:13-31
+	android:authorities
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:31:13-68
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:32:13-37
+	android:name
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:30:13-67
+meta-data#androidx.work.WorkManagerInitializer
+ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:34:13-36:52
+	android:value
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:36:17-49
+	android:name
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:35:17-68
+service#androidx.work.impl.background.systemjob.SystemJobService
+ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:39:9-45:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:42:13-70
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:43:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:44:13-69
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:45:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:41:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:40:13-84
+service#androidx.work.impl.foreground.SystemForegroundService
+ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:46:9-52:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:49:13-77
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:50:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:51:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:52:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:48:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:47:13-81
+receiver#androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:54:9-59:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:57:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:58:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:59:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:56:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:55:13-88
+receiver#androidx.work.impl.background.systemalarm.RescheduleReceiver
+ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:60:9-69:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:63:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:64:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:65:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:62:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:61:13-88
+receiver#androidx.work.impl.diagnostics.DiagnosticsReceiver
+ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:70:9-80:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:73:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:74:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:75:13-57
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:76:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:72:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:71:13-78
+intent-filter#action:name:androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:77:13-79:29
+action#androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:78:17-88
+	android:name
+		ADDED from [androidx.work:work-runtime:2.11.2] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/66b8014ca9a2ab14c42337cc29174cd9/transformed/work-runtime-2.11.2/AndroidManifest.xml:78:25-85
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a000bf276c04fb3a430f1fa7f01b1e42/transformed/window-1.5.0/AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a000bf276c04fb3a430f1fa7f01b1e42/transformed/window-1.5.0/AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a000bf276c04fb3a430f1fa7f01b1e42/transformed/window-1.5.0/AndroidManifest.xml:24:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a000bf276c04fb3a430f1fa7f01b1e42/transformed/window-1.5.0/AndroidManifest.xml:26:9-28:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a000bf276c04fb3a430f1fa7f01b1e42/transformed/window-1.5.0/AndroidManifest.xml:28:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/a000bf276c04fb3a430f1fa7f01b1e42/transformed/window-1.5.0/AndroidManifest.xml:27:13-51
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/c605a69ce88210da1fad54bcade61040/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/c605a69ce88210da1fad54bcade61040/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/c605a69ce88210da1fad54bcade61040/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4902e6182a1402a7b8196a483a4c8a9a/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4902e6182a1402a7b8196a483a4c8a9a/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4902e6182a1402a7b8196a483a4c8a9a/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+permission#fyi.nearly.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4902e6182a1402a7b8196a483a4c8a9a/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4902e6182a1402a7b8196a483a4c8a9a/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4902e6182a1402a7b8196a483a4c8a9a/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4902e6182a1402a7b8196a483a4c8a9a/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4902e6182a1402a7b8196a483a4c8a9a/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+uses-permission#fyi.nearly.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4902e6182a1402a7b8196a483a4c8a9a/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/4902e6182a1402a7b8196a483a4c8a9a/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/bc2b01f7a45a59c04dc33a8fcec85027/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/bc2b01f7a45a59c04dc33a8fcec85027/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/bc2b01f7a45a59c04dc33a8fcec85027/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:30:17-78
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime-android:2.7.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/5a736e614520b97db0a663591524988a/transformed/room-runtime-release/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime-android:2.7.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/5a736e614520b97db0a663591524988a/transformed/room-runtime-release/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime-android:2.7.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/5a736e614520b97db0a663591524988a/transformed/room-runtime-release/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime-android:2.7.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/5a736e614520b97db0a663591524988a/transformed/room-runtime-release/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime-android:2.7.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/5a736e614520b97db0a663591524988a/transformed/room-runtime-release/AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/645b2da3a05798a1d6328e4c0b4614dd/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92

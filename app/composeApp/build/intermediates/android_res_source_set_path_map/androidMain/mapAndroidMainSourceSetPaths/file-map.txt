@@ -1,0 +1,5 @@
+fyi.nearly.shared.composeApp-androidMain-0 /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/generated/updated_navigation_xml/androidMain/res
+fyi.nearly.shared.composeApp-packageAndroidMainResources-1 /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/incremental/androidMain/packageAndroidMainResources/merged.dir
+fyi.nearly.shared.composeApp-packageAndroidMainResources-2 /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/incremental/androidMain/packageAndroidMainResources/stripped.dir
+fyi.nearly.shared.composeApp-packageAndroidMainResources-3 /Users/srikantpandey/Personal/blep.fyi/app/composeApp/build/intermediates/packaged_res/androidMain/packageAndroidMainResources/res
+gradleHome-0 /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle

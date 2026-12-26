@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="StepCounterTest[jvm]" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:25:06.033Z" hostname="Srikants-MacBook-Air.local" time="0.001">
+  <properties/>
+  <testcase name="step_distance_drives_dead_reckoning_without_speed[jvm]" classname="fyi.nearly.core.spatial.StepCounterTest" time="0.001"/>
+  <testcase name="isolated_phone_jostles_move_you_nowhere[jvm]" classname="fyi.nearly.core.spatial.StepCounterTest" time="0.0"/>
+  <testcase name="a_brief_walk_then_stopping_resets_the_warm_up[jvm]" classname="fyi.nearly.core.spatial.StepCounterTest" time="0.0"/>
+  <testcase name="still_device_produces_no_steps[jvm]" classname="fyi.nearly.core.spatial.StepCounterTest" time="0.0"/>
+  <testcase name="credits_distance_only_after_a_walking_rhythm_is_confirmed[jvm]" classname="fyi.nearly.core.spatial.StepCounterTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

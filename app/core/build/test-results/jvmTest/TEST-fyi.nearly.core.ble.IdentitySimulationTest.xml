@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="IdentitySimulationTest[jvm]" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:24:59.013Z" hostname="Srikants-MacBook-Air.local" time="0.081">
+  <properties/>
+  <testcase name="a_rename_follows_a_tracker_through_rotations_and_a_crowd[jvm]" classname="fyi.nearly.core.ble.IdentitySimulationTest" time="0.08"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

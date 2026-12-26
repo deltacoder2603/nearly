@@ -1,0 +1,55 @@
+nearly spremeni tvoj telefon v topel/hladen kazalnik, ki te pripelje naravnost do
+izgubljenih naprav Bluetooth — ključev z obeskom, slušalk, ure, zvočnika, avtomobila,
+skoraj česar koli, kar oddaja Bluetooth.
+
+Brez zemljevida, brez računa, brez nastavljanja. Samo izberi napravo in sledi občutku.
+
+KAKO DELUJE
+1. Umeritev — telefon ploščato prisloni na prsi. Tvoje telo zakrije signal od zadaj
+   in ga naredi usmerjenega.
+2. Zanihaj in pojdi — počasi se obračaj, dokler ni najtopleje, nato pojdi naprej.
+   Velika puščica in topla/hladna barva vodita vsak korak.
+3. Natančna določitev — od blizu nearly proslavi trenutek, ko jo najdeš.
+
+ZAKAJ JE DOBER
+• Smer prek signala — kazalnik s kompasom in signalom, ne meglen radar.
+• Sled na zaslonu, kje si že iskal, obarvana po moči signala.
+• „Topleje sem" — če zaideš, te usmeri nazaj k najmočnejši točki.
+• Pove ti, kdaj je okolje čisto ali moteno in kdaj signala sploh ni.
+• Izbirni zvok in vibracije, ki utripajo hitreje, ko se približuješ.
+
+SPOZNAJ SVOJE NAPRAVE
+Pritisni bližnjo napravo, da odpreš njeno ploščo: signal v živo, stalni ali spreminjajoči (zasebni) naslov Bluetooth in kako dolgo nazaj si jo prvič videl.
+• Preimenuj napravo — ime ostane, tudi ko zamenja id.
+• „Spremljaj to napravo" — nearly jo ima na očeh in te obvešča, dokler je v dosegu.
+• „Opozorilo o pozabljenem" — poveži stvar (obesek na ključih, torbo, slušalke, celo
+  telefon) in nearly zabrenči, ko zdrsne iz dosega Bluetooth — in znova, ko se
+  vrne — da to opaziš, preden odideš brez nje. Deluje v ozadju.
+• Spreminjajoči id se spet poveže v eno napravo, tako da se zgodovina in preimenovanja ne ponastavijo. Na napravi — sam izbereš, kako dolgo si jo zapomni.
+
+TE KAJ ZASLEDUJE?
+Pritisni „Te kaj zasleduje?", da poiščeš neželene sledilnike, ki potujejo s teboj —
+AirTag, Tile, SmartTag ali oddajnik Find My, ki ti ga je morda kdo podtaknil v torbo,
+jakno ali avto. nearly zazna tudi trik, ki ga drugi spregledajo: sledilnik, ki menja
+svoj Bluetooth ID, da ostane anonimen, se izda tako, da se znova in znova pojavlja na
+enaki bližini — prav nepovezanost je povezava. In ker je nearly iskalnik, ne le opozori
+— pripelje te do njega.
+• Zapomni si med sejami — sledilnik, ki se skozi ure vedno znova pojavlja (in, če
+  dovoliš grobo lokacijo, tudi na različnih krajih), bo označen.
+• Spremljaj v ozadju — pusti, da nearly pazi, tudi ko je zaprt, in te obvesti, po
+  urniku, ki varčuje z baterijo.
+• Občutljivost — Sproščeno, Uravnoteženo ali Strogo, da nastaviš, kako vneto opozarja.
+Samo na napravi — nič ne zapusti telefona — in vse lahko kadar koli izklopiš.
+Opomba: zaznavanje sledilnikov je novo in še ni široko preizkušeno v praksi. Lahko spregleda pravega sledilnika (lažno negativno) ali označi neškodljivo napravo (lažno pozitivno) — vzemi ga kot koristen namig, ne jamstvo, in se za svojo varnost ne zanašaj le nanj.
+
+ZASNOVANO ZASEBNO
+Brez računov. Brez oglasov. Brez analitike. Brez zbiranja podatkov. Vse se dogaja na
+tvoji napravi — tvoji pregledi Bluetooth in gibanje nikoli ne zapustijo telefona.
+Lokacija je privzeto izklopljena; ko jo vklopiš, ostane groba in na napravi ter se
+uporablja le za štetje različnih krajev, prek katerih ti sledi sledilnik.
+nearly je brezplačen in odprtokoden: https://github.com/fentas/nearly.fyi
+
+DOBRO JE VEDETI
+nearly najde stvari v dosegu Bluetooth (približno soba, nadstropje ali parkirišče). Ni
+sledilnik GPS/v oblaku — obeska ne more najti čez mesto kot omrežje Find My. Vodi te
+zadnji del poti, prek signala.

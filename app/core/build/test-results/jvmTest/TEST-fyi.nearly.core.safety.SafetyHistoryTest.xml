@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="SafetyHistoryTest[jvm]" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:24:59.229Z" hostname="Srikants-MacBook-Air.local" time="0.031">
+  <properties/>
+  <testcase name="context_diversity_excludes_the_learned_baseline[jvm]" classname="fyi.nearly.core.safety.SafetyHistoryTest" time="0.026"/>
+  <testcase name="mute_ignores_blank_and_dedupes[jvm]" classname="fyi.nearly.core.safety.SafetyHistoryTest" time="0.001"/>
+  <testcase name="the_mute_list_is_capped_newest_wins[jvm]" classname="fyi.nearly.core.safety.SafetyHistoryTest" time="0.0"/>
+  <testcase name="single_context_recurrence_is_persistent_but_not_diverse[jvm]" classname="fyi.nearly.core.safety.SafetyHistoryTest" time="0.002"/>
+  <testcase name="a_new_context_is_recorded_despite_the_time_throttle[jvm]" classname="fyi.nearly.core.safety.SafetyHistoryTest" time="0.0"/>
+  <testcase name="throttle_drops_records_within_the_min_gap[jvm]" classname="fyi.nearly.core.safety.SafetyHistoryTest" time="0.0"/>
+  <testcase name="seen_across_separate_hours_is_persistent[jvm]" classname="fyi.nearly.core.safety.SafetyHistoryTest" time="0.0"/>
+  <testcase name="the_encounter_log_is_capped_at_maxEntries[jvm]" classname="fyi.nearly.core.safety.SafetyHistoryTest" time="0.001"/>
+  <testcase name="load_tolerates_a_corrupt_or_truncated_encounter_log[jvm]" classname="fyi.nearly.core.safety.SafetyHistoryTest" time="0.0"/>
+  <testcase name="mute_list_round_trips_and_is_independent_per_address[jvm]" classname="fyi.nearly.core.safety.SafetyHistoryTest" time="0.0"/>
+  <testcase name="enabled_by_default_with_an_empty_log[jvm]" classname="fyi.nearly.core.safety.SafetyHistoryTest" time="0.0"/>
+  <testcase name="turning_off_clears_the_log[jvm]" classname="fyi.nearly.core.safety.SafetyHistoryTest" time="0.0"/>
+  <testcase name="mute_list_survives_the_remember_toggle[jvm]" classname="fyi.nearly.core.safety.SafetyHistoryTest" time="0.001"/>
+  <testcase name="old_encounters_age_out_of_the_window[jvm]" classname="fyi.nearly.core.safety.SafetyHistoryTest" time="0.0"/>
+  <testcase name="bursts_within_one_hour_count_once[jvm]" classname="fyi.nearly.core.safety.SafetyHistoryTest" time="0.0"/>
+  <testcase name="unknown_kind_is_never_recorded[jvm]" classname="fyi.nearly.core.safety.SafetyHistoryTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

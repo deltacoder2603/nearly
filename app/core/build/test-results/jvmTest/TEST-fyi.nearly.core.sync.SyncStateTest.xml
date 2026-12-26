@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="SyncStateTest[jvm]" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:25:06.156Z" hostname="Srikants-MacBook-Air.local" time="0.004">
+  <properties/>
+  <testcase name="unchangedLocalEditKeepsState[jvm]" classname="fyi.nearly.core.sync.SyncStateTest" time="0.0"/>
+  <testcase name="removalPropagatesViaTombstone[jvm]" classname="fyi.nearly.core.sync.SyncStateTest" time="0.0"/>
+  <testcase name="encodeDecodeRoundtrips[jvm]" classname="fyi.nearly.core.sync.SyncStateTest" time="0.001"/>
+  <testcase name="decodeToleratesGarbageLines[jvm]" classname="fyi.nearly.core.sync.SyncStateTest" time="0.001"/>
+  <testcase name="mergeIsIdempotent[jvm]" classname="fyi.nearly.core.sync.SyncStateTest" time="0.0"/>
+  <testcase name="threeWayConvergence[jvm]" classname="fyi.nearly.core.sync.SyncStateTest" time="0.0"/>
+  <testcase name="clearedNameTombstonesAndWins[jvm]" classname="fyi.nearly.core.sync.SyncStateTest" time="0.0"/>
+  <testcase name="newerWriteWins[jvm]" classname="fyi.nearly.core.sync.SyncStateTest" time="0.0"/>
+  <testcase name="mergeUnionsAndIsCommutative[jvm]" classname="fyi.nearly.core.sync.SyncStateTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

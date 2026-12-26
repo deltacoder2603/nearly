@@ -1,0 +1,58 @@
+nearly transforma o teu telemóvel num ponteiro quente/frio que te leva diretamente aos teus
+objetos Bluetooth perdidos — chaves com uma etiqueta, auriculares, um relógio, uma coluna,
+quase tudo o que emite Bluetooth.
+
+Sem mapa, sem conta, sem configuração. Basta escolher o dispositivo e seguir a sensação.
+
+COMO FUNCIONA
+1. Calibra — segura o telemóvel plano contra o peito. O teu corpo bloqueia o sinal por
+   trás, tornando-o direcional.
+2. Roda e anda — roda devagar até estar mais quente, depois anda em frente. Uma seta
+   grande e uma cor quente/fria guiam cada passo.
+3. Localiza — de perto, o nearly celebra o momento em que o encontras.
+
+PORQUE É BOM
+• Direção pelo sinal — um ponteiro de bússola e sinal, não um radar difuso.
+• Um rasto no ecrã de onde procuraste, colorido pela intensidade do sinal.
+• „Mais quente por aqui" — se te desviares, aponta-te de volta ao ponto mais forte.
+• Diz-te quando o ambiente está limpo ou com ruído e quando não há sinal nenhum.
+• Som e vibração opcionais que pulsam mais depressa à medida que te aproximas.
+
+CONHECE OS TEUS DISPOSITIVOS
+Toca num dispositivo próximo para abrir o seu painel: sinal em tempo real, endereço Bluetooth fixo ou rotativo (privado) e há quanto tempo o viste pela primeira vez.
+• Muda o nome de um dispositivo — o nome mantém-se mesmo quando muda de id.
+• „Vigiar este dispositivo" — o nearly mantém-no debaixo de olho e avisa-te enquanto está ao alcance.
+• „Alerta de esquecimento" — associa um objeto (uma etiqueta nas chaves, uma mala,
+  auriculares, até o telemóvel) e o nearly vibra quando sai do alcance Bluetooth —
+  e de novo quando volta — para que repares antes de saíres sem ele. Funciona em
+  segundo plano.
+• Um id rotativo é reunido num só dispositivo, por isso o histórico e os nomes não são repostos. No dispositivo — escolhes durante quanto tempo é lembrado.
+
+ALGO TE ESTÁ A SEGUIR?
+Toca em „Algo te está a seguir?" para procurar rastreadores indesejados que viajam contigo
+— um AirTag, Tile, SmartTag ou baliza Find My que alguém possa ter metido na tua mala,
+casaco ou carro. O nearly também apanha o truque que os outros falham: um rastreador que
+muda o seu ID Bluetooth para se manter anónimo trai-se ao reaparecer à mesma curta
+distância, vezes sem conta — é precisamente a não correlação que faz a correlação. E como o
+nearly é um localizador, não se limita a avisar — leva-te até ele.
+• Lembrar entre sessões — uma etiqueta que continua a aparecer ao longo das horas (e,
+  se permitires localização aproximada, em vários sítios distintos) é assinalada.
+• Vigiar em segundo plano — deixa o nearly de olho atento mesmo fechado e notificar-te,
+  num horário que poupa bateria.
+• Sensibilidade — Relaxada, Equilibrada ou Estrita, para afinar a vontade com que
+  assinala.
+Apenas no dispositivo — nada sai do teu telemóvel — e podes desativar tudo a qualquer
+momento.
+Nota: a deteção de rastreadores é nova e ainda não foi amplamente testada no terreno. Pode não detetar um rastreador real (falso negativo) ou assinalar um dispositivo inofensivo (falso positivo); encara-a como um sinal útil, não uma garantia, e não dependas só dela para a tua segurança.
+
+PRIVADO POR CONCEÇÃO
+Sem contas. Sem anúncios. Sem análises. Sem recolha de dados. Tudo acontece no teu
+dispositivo — as tuas análises Bluetooth e a deteção de movimento nunca saem do telemóvel.
+A localização está desativada por predefinição; se a ativares, mantém-se aproximada e no
+dispositivo, usada apenas para contar os sítios distintos por onde um rastreador te segue.
+O nearly é gratuito e de código aberto: https://github.com/fentas/nearly.fyi
+
+BOM SABER
+O nearly encontra coisas dentro do alcance Bluetooth (aproximadamente uma sala, um piso ou
+um estacionamento). Não é um rastreador GPS/na nuvem — não consegue localizar uma etiqueta
+do outro lado da cidade como uma rede Find My. Guia-te no último trajeto, pelo sinal.

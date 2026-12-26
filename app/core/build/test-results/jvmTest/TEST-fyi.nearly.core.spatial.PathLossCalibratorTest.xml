@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="PathLossCalibratorTest[jvm]" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:25:05.966Z" hostname="Srikants-MacBook-Air.local" time="0.004">
+  <properties/>
+  <testcase name="recovers_known_path_loss_parameters[jvm]" classname="fyi.nearly.core.spatial.PathLossCalibratorTest" time="0.001"/>
+  <testcase name="clamps_exponent_into_a_sane_range[jvm]" classname="fyi.nearly.core.spatial.PathLossCalibratorTest" time="0.002"/>
+  <testcase name="returns_null_without_enough_distance_spread[jvm]" classname="fyi.nearly.core.spatial.PathLossCalibratorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

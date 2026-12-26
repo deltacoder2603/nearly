@@ -1,0 +1,61 @@
+nearly transforme ton téléphone en un pointeur chaud/froid qui te conduit droit à tes
+objets Bluetooth perdus — des clés avec une balise, des écouteurs, une montre, une
+enceinte, ta voiture, presque tout ce qui émet du Bluetooth.
+
+Pas de carte, pas de compte, pas de configuration. Choisis simplement l'appareil et
+suis la sensation.
+
+COMMENT ÇA MARCHE
+1. Calibre — tiens le téléphone à plat contre ta poitrine. Ton corps masque le signal
+   par l'arrière, ce qui le rend directionnel.
+2. Balaie et marche — tourne lentement jusqu'à ce que ce soit le plus chaud, puis
+   avance. Une grande flèche et une couleur chaud/froid guident chaque pas.
+3. Localise — de près, nearly célèbre le moment où tu le trouves.
+
+CE QUI LE REND BON
+• Direction par le signal — un pointeur boussole-et-signal, pas un radar flou.
+• Une trace à l'écran de l'endroit où tu as cherché, colorée selon la force du signal.
+• « Plus chaud par ici » — si tu t'écartes, il te ramène vers le point le plus fort.
+• Il te dit quand l'environnement est clair ou perturbé et quand il n'y a aucun signal.
+• Son et vibration en option, qui pulsent plus vite à mesure que tu t'approches.
+
+CONNAIS TES APPAREILS
+Touche un appareil proche pour ouvrir son panneau : signal en direct, adresse Bluetooth fixe ou tournante (privée), et depuis quand tu l'as vu.
+• Renomme un appareil — le nom reste même quand son id change.
+• « Surveiller cet appareil » — nearly le garde à l'œil et te prévient tant qu'il est à portée.
+• « Alerte d'oubli » — relie un objet (clés, sac, écouteurs) et nearly
+  vibre quand il sort de la portée Bluetooth, puis au retour — pour que tu le
+  remarques avant de partir sans lui. En arrière-plan.
+• Un id tournant est recousu en un seul appareil, donc l'historique et les renommages ne se réinitialisent pas. Sur l'appareil — tu choisis la durée de mémorisation.
+
+QUELQUE CHOSE TE SUIT-IL ?
+Touche « Quelque chose te suit-il ? » pour rechercher des traceurs indésirables qui
+voyagent avec toi — un AirTag, un Tile, un SmartTag ou une balise Find My que quelqu'un
+aurait pu glisser dans ton sac, ton manteau ou ta voiture. nearly repère aussi l'astuce
+que les autres manquent : un traceur qui change son identifiant Bluetooth pour rester
+anonyme se trahit en réapparaissant encore et encore à la même courte distance — c'est
+précisément la non-corrélation qui fait la corrélation. Et comme nearly est un chercheur,
+il ne se contente pas d'avertir — il t'y conduit.
+• Mémoriser entre les sessions — une balise qui ne cesse de réapparaître au fil des
+  heures (et, si tu autorises la localisation approximative, à travers différents
+  endroits) est signalée.
+• Surveiller en arrière-plan — laisse nearly rester à l'affût même fermé et te
+  prévenir, selon un rythme qui ménage la batterie.
+• Sensibilité — Détendue, Équilibrée ou Stricte, pour régler l'empressement à
+  signaler.
+Uniquement sur l'appareil — rien ne quitte ton téléphone — et tu peux tout désactiver
+à tout moment.
+À noter : la détection de traceurs est récente et pas encore largement testée sur le terrain. Elle peut manquer un vrai traceur (faux négatif) ou signaler un appareil inoffensif (faux positif) ; considérez-la comme un indice utile, pas une garantie, et ne comptez pas uniquement dessus pour votre sécurité.
+
+PRIVÉ PAR CONCEPTION
+Pas de comptes. Pas de publicités. Pas d'analyses. Aucune collecte de données. Tout se
+passe sur ton appareil — tes analyses Bluetooth et tes mouvements ne quittent jamais le
+téléphone. La localisation est désactivée par défaut ; active-la et elle reste
+approximative et sur l'appareil, utilisée uniquement pour compter les différents
+endroits où un traceur te suit. nearly est gratuit et open source :
+https://github.com/fentas/nearly.fyi
+
+BON À SAVOIR
+nearly trouve les choses à portée Bluetooth (environ une pièce, un étage ou un parking).
+Ce n'est pas un traceur GPS/cloud — il ne peut pas localiser une balise à l'autre bout
+de la ville comme un réseau Find My. Il te guide sur la dernière portion, par le signal.

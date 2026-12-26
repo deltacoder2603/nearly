@@ -1,0 +1,31 @@
+# Generate with: `xcodegen generate` (run in this folder).
+# Single-target watchOS app (watchOS 9+) linking the shared NearlyCore framework.
+name: watchApp
+options:
+  bundleIdPrefix: fyi.nearly
+  deploymentTarget:
+    watchOS: "9.0"
+  createIntermediateGroups: true
+
+targets:
+  watchApp:
+    type: application
+    platform: watchOS
+    sources:
+      - path: "watchApp Watch App"
+    info:
+      path: "watchApp Watch App/Info.plist"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: fyi.nearly.watchkitapp
+        SWIFT_VERSION: "5.0"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        # Link the Kotlin/Native watchOS framework produced by Gradle from :core.
+        FRAMEWORK_SEARCH_PATHS: "$(SRCROOT)/../core/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)"
+        OTHER_LDFLAGS: "$(inherited) -framework NearlyCore"
+    preBuildScripts:
+      - name: Compile NearlyCore Framework
+        basedOnDependencyAnalysis: false
+        script: |
+          cd "$SRCROOT/.."
+          ./gradlew :core:embedAndSignAppleFrameworkForXcode

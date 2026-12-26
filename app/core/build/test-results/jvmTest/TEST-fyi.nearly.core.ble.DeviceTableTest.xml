@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="DeviceTableTest[jvm]" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:24:58.960Z" hostname="Srikants-MacBook-Air.local" time="0.05">
+  <properties/>
+  <testcase name="pruneRemovesStaleDevices[jvm]" classname="fyi.nearly.core.ble.DeviceTableTest" time="0.024"/>
+  <testcase name="dedupesByIdAndKeepsLatestRssi[jvm]" classname="fyi.nearly.core.ble.DeviceTableTest" time="0.001"/>
+  <testcase name="blankAliasFallsBackToName[jvm]" classname="fyi.nearly.core.ble.DeviceTableTest" time="0.001"/>
+  <testcase name="ordersConnectedThenNamedThenByRssi[jvm]" classname="fyi.nearly.core.ble.DeviceTableTest" time="0.017"/>
+  <testcase name="unnamedDeviceFallsBackToIdAndNotNamed[jvm]" classname="fyi.nearly.core.ble.DeviceTableTest" time="0.001"/>
+  <testcase name="preservesAliasAcrossUpserts[jvm]" classname="fyi.nearly.core.ble.DeviceTableTest" time="0.0"/>
+  <testcase name="clearEmptiesTable[jvm]" classname="fyi.nearly.core.ble.DeviceTableTest" time="0.002"/>
+  <testcase name="hidesUnnamedUnlessRequested[jvm]" classname="fyi.nearly.core.ble.DeviceTableTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

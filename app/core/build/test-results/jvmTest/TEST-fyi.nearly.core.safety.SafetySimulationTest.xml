@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="SafetySimulationTest[jvm]" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:24:59.559Z" hostname="Srikants-MacBook-Air.local" time="0.043">
+  <properties/>
+  <testcase name="scenario_suite[jvm]" classname="fyi.nearly.core.safety.SafetySimulationTest" time="0.043"/>
+  <system-out><![CDATA[safety detection — scenario suite (Find My suspect)
+scenario                               result    ctx  nbl  hrs  want   ok
+planted follower (no GPS, 3 contexts)  ALERT       3    2    3  ALERT  ✓
+commute neighbour (1 context x4)       WARN        1    0    4  —      ✓
+household gadget (home only x4)        WARN        1    0    4  —      ✓
+follower (location on, 2 places)       ALERT       2    1    2  ALERT  ✓
+brief stranger (1 sighting)            WARN        1    0    1  —      ✓
+
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

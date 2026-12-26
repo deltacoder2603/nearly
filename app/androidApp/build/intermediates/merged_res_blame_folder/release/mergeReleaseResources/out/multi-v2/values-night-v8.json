@@ -1,0 +1,28 @@
+{
+    "logs": [
+        {
+            "outputFile": "fyi.nearly.androidApp-mergeReleaseResources-1:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "/Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/res/values-night/themes.xml",
+                    "from": {
+                        "startLines": "2,4",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,103",
+                        "endLines": "2,11",
+                        "endColumns": "46,12",
+                        "endOffsets": "97,671"
+                    },
+                    "to": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,102",
+                        "endLines": "2,10",
+                        "endColumns": "46,12",
+                        "endOffsets": "97,670"
+                    }
+                }
+            ]
+        }
+    ]
+}

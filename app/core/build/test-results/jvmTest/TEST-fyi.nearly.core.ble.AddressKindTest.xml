@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="AddressKindTest[jvm]" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:24:58.877Z" hostname="Srikants-MacBook-Air.local" time="0.035">
+  <properties/>
+  <testcase name="static_random_is_its_own_kind[jvm]" classname="fyi.nearly.core.ble.AddressKindTest" time="0.029"/>
+  <testcase name="resolvable_and_non_resolvable_private_rotate[jvm]" classname="fyi.nearly.core.ble.AddressKindTest" time="0.0"/>
+  <testcase name="public_mac_top_bits_10[jvm]" classname="fyi.nearly.core.ble.AddressKindTest" time="0.0"/>
+  <testcase name="non_mac_ids_are_opaque[jvm]" classname="fyi.nearly.core.ble.AddressKindTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

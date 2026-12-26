@@ -1,0 +1,9 @@
+fyi.nearly.androidApp-pngs-0 /Users/srikantpandey/Personal/blep.fyi/app/androidApp/build/generated/res/pngs/release
+fyi.nearly.androidApp-updated_navigation_xml-1 /Users/srikantpandey/Personal/blep.fyi/app/androidApp/build/generated/updated_navigation_xml/release
+fyi.nearly.androidApp-packageReleaseResources-2 /Users/srikantpandey/Personal/blep.fyi/app/androidApp/build/intermediates/incremental/release/packageReleaseResources/merged.dir
+fyi.nearly.androidApp-packageReleaseResources-3 /Users/srikantpandey/Personal/blep.fyi/app/androidApp/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
+fyi.nearly.androidApp-merged-not-compiled-resources-4 /Users/srikantpandey/Personal/blep.fyi/app/androidApp/build/intermediates/merged-not-compiled-resources/release
+fyi.nearly.androidApp-release-5 /Users/srikantpandey/Personal/blep.fyi/app/androidApp/build/intermediates/merged_res/release/mergeReleaseResources
+fyi.nearly.androidApp-main-6 /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/main/res
+fyi.nearly.androidApp-release-7 /Users/srikantpandey/Personal/blep.fyi/app/androidApp/src/release/res
+gradleHome-0 /private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle

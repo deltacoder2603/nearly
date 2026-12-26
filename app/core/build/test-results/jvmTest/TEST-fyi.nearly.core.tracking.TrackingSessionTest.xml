@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="TrackingSessionTest[jvm]" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:25:06.187Z" hostname="Srikants-MacBook-Air.local" time="0.002">
+  <properties/>
+  <testcase name="resetReturnsToCalibration[jvm]" classname="fyi.nearly.core.tracking.TrackingSessionTest" time="0.0"/>
+  <testcase name="proximityIsClampedToUnitRange[jvm]" classname="fyi.nearly.core.tracking.TrackingSessionTest" time="0.0"/>
+  <testcase name="sweepLocksOntoBearingAndStartsWalk[jvm]" classname="fyi.nearly.core.tracking.TrackingSessionTest" time="0.001"/>
+  <testcase name="sweepLocksOnceTheUserActuallyTurns[jvm]" classname="fyi.nearly.core.tracking.TrackingSessionTest" time="0.0"/>
+  <testcase name="sweepGuidesWarmerWhenRisingAndColderWhenFalling[jvm]" classname="fyi.nearly.core.tracking.TrackingSessionTest" time="0.0"/>
+  <testcase name="fullFlowReachesCompletion[jvm]" classname="fyi.nearly.core.tracking.TrackingSessionTest" time="0.0"/>
+  <testcase name="walkOvershootTriggersReorient[jvm]" classname="fyi.nearly.core.tracking.TrackingSessionTest" time="0.0"/>
+  <testcase name="pinpointHandsBackToReorientWhenSignalIsLost[jvm]" classname="fyi.nearly.core.tracking.TrackingSessionTest" time="0.0"/>
+  <testcase name="calibrationCompletesAndRecordsBaselineThenSweeps[jvm]" classname="fyi.nearly.core.tracking.TrackingSessionTest" time="0.0"/>
+  <testcase name="sweepDoesNotLockWithoutRotationWhenHeadingIsKnown[jvm]" classname="fyi.nearly.core.tracking.TrackingSessionTest" time="0.0"/>
+  <testcase name="startsInCalibrationAskingForChestHold[jvm]" classname="fyi.nearly.core.tracking.TrackingSessionTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

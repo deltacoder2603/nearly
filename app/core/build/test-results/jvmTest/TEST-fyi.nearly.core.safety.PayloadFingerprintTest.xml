@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="PayloadFingerprintTest[jvm]" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:24:59.209Z" hostname="Srikants-MacBook-Air.local" time="0.016">
+  <properties/>
+  <testcase name="order_independent_for_service_uuids[jvm]" classname="fyi.nearly.core.safety.PayloadFingerprintTest" time="0.004"/>
+  <testcase name="differs_by_device_class[jvm]" classname="fyi.nearly.core.safety.PayloadFingerprintTest" time="0.009"/>
+  <testcase name="stable_across_a_mac_rotation_when_only_the_value_bytes_change[jvm]" classname="fyi.nearly.core.safety.PayloadFingerprintTest" time="0.0"/>
+  <testcase name="empty_payload_has_no_fingerprint[jvm]" classname="fyi.nearly.core.safety.PayloadFingerprintTest" time="0.0"/>
+  <testcase name="differs_on_record_type_even_at_the_same_length[jvm]" classname="fyi.nearly.core.safety.PayloadFingerprintTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

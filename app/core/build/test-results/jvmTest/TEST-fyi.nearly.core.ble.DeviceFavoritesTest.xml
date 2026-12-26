@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="DeviceFavoritesTest[jvm]" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:24:58.943Z" hostname="Srikants-MacBook-Air.local" time="0.006">
+  <properties/>
+  <testcase name="empty_by_default[jvm]" classname="fyi.nearly.core.ble.DeviceFavoritesTest" time="0.002"/>
+  <testcase name="survives_a_new_instance_on_the_same_store[jvm]" classname="fyi.nearly.core.ble.DeviceFavoritesTest" time="0.001"/>
+  <testcase name="caps_the_set_newest_wins[jvm]" classname="fyi.nearly.core.ble.DeviceFavoritesTest" time="0.001"/>
+  <testcase name="toggle_adds_then_removes_and_reports_new_state[jvm]" classname="fyi.nearly.core.ble.DeviceFavoritesTest" time="0.0"/>
+  <testcase name="blank_id_is_ignored[jvm]" classname="fyi.nearly.core.ble.DeviceFavoritesTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

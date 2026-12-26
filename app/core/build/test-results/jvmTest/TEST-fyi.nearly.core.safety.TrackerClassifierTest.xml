@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="TrackerClassifierTest[jvm]" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:24:59.604Z" hostname="Srikants-MacBook-Air.local" time="0.004">
+  <properties/>
+  <testcase name="malformed_apple_tlv_length_does_not_crash_or_match[jvm]" classname="fyi.nearly.core.safety.TrackerClassifierTest" time="0.0"/>
+  <testcase name="find_my_record_is_found_after_another_apple_tlv[jvm]" classname="fyi.nearly.core.safety.TrackerClassifierTest" time="0.0"/>
+  <testcase name="dult_service_uuids_are_recognised_as_separated[jvm]" classname="fyi.nearly.core.safety.TrackerClassifierTest" time="0.0"/>
+  <testcase name="unrelated_service_uuids_stay_unknown[jvm]" classname="fyi.nearly.core.safety.TrackerClassifierTest" time="0.0"/>
+  <testcase name="apple_offline_finding_is_a_separated_find_my_tracker[jvm]" classname="fyi.nearly.core.safety.TrackerClassifierTest" time="0.001"/>
+  <testcase name="airtag_with_owner_is_find_my_but_not_separated[jvm]" classname="fyi.nearly.core.safety.TrackerClassifierTest" time="0.001"/>
+  <testcase name="apple_with_empty_manufacturer_payload_is_not_a_tracker[jvm]" classname="fyi.nearly.core.safety.TrackerClassifierTest" time="0.0"/>
+  <testcase name="random_address_flag_is_carried_through[jvm]" classname="fyi.nearly.core.safety.TrackerClassifierTest" time="0.0"/>
+  <testcase name="tile_and_smarttag_service_uuids_are_recognised[jvm]" classname="fyi.nearly.core.safety.TrackerClassifierTest" time="0.0"/>
+  <testcase name="apple_non_finding_payload_is_not_a_tracker[jvm]" classname="fyi.nearly.core.safety.TrackerClassifierTest" time="0.001"/>
+  <testcase name="bare_samsung_manufacturer_id_is_not_a_smarttag[jvm]" classname="fyi.nearly.core.safety.TrackerClassifierTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

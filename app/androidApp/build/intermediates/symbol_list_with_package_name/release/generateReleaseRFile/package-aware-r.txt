@@ -1,0 +1,10 @@
+fyi.nearly
+array android_wear_capabilities
+color nearly_ink
+color nearly_mist
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable ic_nearly
+mipmap ic_launcher
+string app_name
+style Theme_Nearly

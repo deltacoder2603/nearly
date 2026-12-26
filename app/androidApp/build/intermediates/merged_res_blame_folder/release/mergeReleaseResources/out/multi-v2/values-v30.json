@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "fyi.nearly.androidApp-mergeReleaseResources-1:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "/private/var/folders/c7/dlg92ljs1pdb8nb5_df4vlz80000gn/T/cursor-sandbox-cache/2870182272ce80def2889c31737cd265/gradle/caches/9.5.1/transforms/def8451bd864bcf62188c9ffb48e3e9f/transformed/material3/res/values-v30/values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

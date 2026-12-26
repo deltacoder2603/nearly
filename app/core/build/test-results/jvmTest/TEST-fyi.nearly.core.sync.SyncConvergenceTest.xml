@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="SyncConvergenceTest[jvm]" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:25:06.037Z" hostname="Srikants-MacBook-Air.local" time="0.059">
+  <properties/>
+  <testcase name="messagesRelayBothDirections[jvm]" classname="fyi.nearly.core.sync.SyncConvergenceTest" time="0.029"/>
+  <testcase name="renameOnWatchReachesPhone[jvm]" classname="fyi.nearly.core.sync.SyncConvergenceTest" time="0.016"/>
+  <testcase name="settingsAndMutesPropagateBothWays[jvm]" classname="fyi.nearly.core.sync.SyncConvergenceTest" time="0.005"/>
+  <testcase name="twoDevicesConvergeOnTheUnionOfFavourites[jvm]" classname="fyi.nearly.core.sync.SyncConvergenceTest" time="0.005"/>
+  <testcase name="convergenceTerminates[jvm]" classname="fyi.nearly.core.sync.SyncConvergenceTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

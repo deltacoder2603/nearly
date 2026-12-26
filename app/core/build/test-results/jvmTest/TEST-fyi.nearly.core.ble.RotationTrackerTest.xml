@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="RotationTrackerTest[jvm]" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:24:59.146Z" hostname="Srikants-MacBook-Air.local" time="0.02">
+  <properties/>
+  <testcase name="a_stable_device_is_its_own_identity[jvm]" classname="fyi.nearly.core.ble.RotationTrackerTest" time="0.001"/>
+  <testcase name="jitter_around_an_unchanged_mean_stays_high_confidence[jvm]" classname="fyi.nearly.core.ble.RotationTrackerTest" time="0.008"/>
+  <testcase name="a_collision_keeps_both_candidates_as_a_contested_branch[jvm]" classname="fyi.nearly.core.ble.RotationTrackerTest" time="0.001"/>
+  <testcase name="a_matching_payload_fingerprint_bridges_a_wider_dB_jump[jvm]" classname="fyi.nearly.core.ble.RotationTrackerTest" time="0.0"/>
+  <testcase name="a_branch_resolves_to_the_survivor_when_the_other_candidate_leaves[jvm]" classname="fyi.nearly.core.ble.RotationTrackerTest" time="0.0"/>
+  <testcase name="two_devices_at_the_same_range_are_not_merged[jvm]" classname="fyi.nearly.core.ble.RotationTrackerTest" time="0.001"/>
+  <testcase name="current_address_follows_a_device_across_its_rotation[jvm]" classname="fyi.nearly.core.ble.RotationTrackerTest" time="0.001"/>
+  <testcase name="a_close_handover_is_confident_even_on_a_loose_dB_match[jvm]" classname="fyi.nearly.core.ble.RotationTrackerTest" time="0.0"/>
+  <testcase name="a_mismatched_payload_fingerprint_vetoes_a_same_range_handover[jvm]" classname="fyi.nearly.core.ble.RotationTrackerTest" time="0.001"/>
+  <testcase name="a_matching_fingerprint_lifts_confidence_on_a_loose_range_match[jvm]" classname="fyi.nearly.core.ble.RotationTrackerTest" time="0.0"/>
+  <testcase name="clean_rotation_carries_the_lineage_with_full_confidence[jvm]" classname="fyi.nearly.core.ble.RotationTrackerTest" time="0.0"/>
+  <testcase name="history_records_each_id_with_its_lifetime_and_hop_quality[jvm]" classname="fyi.nearly.core.ble.RotationTrackerTest" time="0.001"/>
+  <testcase name="confidence_is_a_cumulative_mean_over_all_rotations[jvm]" classname="fyi.nearly.core.ble.RotationTrackerTest" time="0.001"/>
+  <testcase name="stable_id_has_no_rotations[jvm]" classname="fyi.nearly.core.ble.RotationTrackerTest" time="0.0"/>
+  <testcase name="a_moving_device_correlates_along_its_trend[jvm]" classname="fyi.nearly.core.ble.RotationTrackerTest" time="0.001"/>
+  <testcase name="reports_correlating_while_a_handover_is_pending[jvm]" classname="fyi.nearly.core.ble.RotationTrackerTest" time="0.0"/>
+  <testcase name="a_new_device_at_a_different_range_is_its_own_track[jvm]" classname="fyi.nearly.core.ble.RotationTrackerTest" time="0.001"/>
+  <testcase name="a_weaker_dB_match_lowers_confidence[jvm]" classname="fyi.nearly.core.ble.RotationTrackerTest" time="0.001"/>
+  <testcase name="identity_carries_the_whole_lineage_of_addresses[jvm]" classname="fyi.nearly.core.ble.RotationTrackerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

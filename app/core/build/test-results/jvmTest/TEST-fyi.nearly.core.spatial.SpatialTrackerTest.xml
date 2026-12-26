@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="SpatialTrackerTest[jvm]" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:25:05.993Z" hostname="Srikants-MacBook-Air.local" time="0.038">
+  <properties/>
+  <testcase name="estimate_carries_an_uncertainty_ellipse_that_is_finite[jvm]" classname="fyi.nearly.core.spatial.SpatialTrackerTest" time="0.004"/>
+  <testcase name="deadReckoning_reconstructs_the_L_path[jvm]" classname="fyi.nearly.core.spatial.SpatialTrackerTest" time="0.004"/>
+  <testcase name="estimator_locates_the_target_after_an_L_walk[jvm]" classname="fyi.nearly.core.spatial.SpatialTrackerTest" time="0.003"/>
+  <testcase name="filter_finds_the_target_one_floor_up_after_you_climb[jvm]" classname="fyi.nearly.core.spatial.SpatialTrackerTest" time="0.003"/>
+  <testcase name="a_stationary_target_does_not_wander_while_you_stand_still[jvm]" classname="fyi.nearly.core.spatial.SpatialTrackerTest" time="0.005"/>
+  <testcase name="bearing_points_at_the_target_and_oncourse_is_positive[jvm]" classname="fyi.nearly.core.spatial.SpatialTrackerTest" time="0.002"/>
+  <testcase name="coarse_gps_fixes_are_ignored_until_they_converge[jvm]" classname="fyi.nearly.core.spatial.SpatialTrackerTest" time="0.001"/>
+  <testcase name="no_sensors_degrades_to_a_single_point_without_crashing[jvm]" classname="fyi.nearly.core.spatial.SpatialTrackerTest" time="0.0"/>
+  <testcase name="estimate_follows_a_moving_target[jvm]" classname="fyi.nearly.core.spatial.SpatialTrackerTest" time="0.008"/>
+  <testcase name="gps_fix_pulls_the_track_toward_the_reported_position[jvm]" classname="fyi.nearly.core.spatial.SpatialTrackerTest" time="0.002"/>
+  <testcase name="updateGeo_projects_raw_latlon_into_the_local_track[jvm]" classname="fyi.nearly.core.spatial.SpatialTrackerTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

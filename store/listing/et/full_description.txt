@@ -1,0 +1,56 @@
+nearly muudab su telefoni sooja/külma osutiks, mis juhatab sind otse kadunud
+Bluetooth-asjadeni — sildiga võtmed, kõrvaklapid, kell, kõlar, su auto, peaaegu kõik,
+mis Bluetoothi edastab.
+
+Ei kaarti, ei kontot, ei seadistust. Lihtsalt vali seade ja järgi tunnet.
+
+KUIDAS SEE TÖÖTAB
+1. Kalibreeri — hoia telefoni lapiti vastu rinda. Su keha varjab signaali tagant,
+   muutes selle suunatundlikuks.
+2. Pööra ja kõnni — pööra aeglaselt, kuni on kõige soojem, siis kõnni edasi. Suur nool
+   ja soe/külm värv juhivad iga sammu.
+3. Täpne asukoht — lähedalt tähistab nearly hetke, mil selle leiad.
+
+MIKS SEE HEA ON
+• Suund signaali järgi — kompassi ja signaali osuti, mitte hägune radar.
+• Ekraanil jälg sellest, kus oled otsinud, värvitud signaalitugevuse järgi.
+• „Soojem siiapoole" — kui eksid, juhatab see sind tagasi tugevaima punkti juurde.
+• Ütleb, millal keskkond on puhas või häiritud ja millal signaali pole.
+• Valikuline heli ja vibratsioon, mis pulseerib kiiremini, mida lähemale jõuad.
+
+TUNNE OMA SEADMEID
+Puuduta lähedalolevat seadet, et avada selle paneel: reaalajas signaal, püsiv või vahelduv (privaatne) Bluetoothi aadress ja millal nägid seda esimest korda.
+• Nimeta seade ümber — nimi püsib ka siis, kui id vahetub.
+• „Jälgi seda seadet" — nearly hoiab sellel silma peal ja teavitab, kuni see on levialas.
+• „Mahajätmise hoiatus" — seo mõni asi (silt su võtmetel, kott, kõrvaklapid,
+  isegi su telefon) ja nearly annab värina, kui see libiseb Bluetoothi levialast
+  välja — ja taas, kui see naaseb — nii et märkad seda enne, kui ilma selleta
+  ära kõnnid. Töötab taustal.
+• Vahelduv id ühendatakse tagasi üheks seadmeks, nii et ajalugu ja ümbernimetused ei lähtestu. Seadmes — sina valid, kui kaua seadet mäletatakse.
+
+KAS KEEGI JÄLGIB SIND?
+Puuduta „Kas keegi jälgib sind?", et otsida soovimatuid jälgijaid, kes sinuga kaasas
+reisivad — AirTag, Tile, SmartTag või Find My majakas, mille keegi võis su kotti, jope
+või autosse pista. nearly märkab ka trikki, mille teised jätavad kahe silma vahele:
+jälgija, mis vahetab oma Bluetoothi ID-d, et jääda anonüümseks, reedab end sellega, et
+ilmub ikka ja jälle samale lähedusele — just korrelatsiooni puudumine ongi
+korrelatsioon. Ja kuna nearly on otsija, ei hoiata see ainult — see viib su kohale.
+• Pea seansside vahel meeles — silt, mis tundide jooksul aina uuesti ilmub (ja, kui
+  lubad ligikaudse asukoha, ka eri kohtades), märgistatakse.
+• Jälgi taustal — lase nearlyil suletuna silma peal hoida ja sind teavitada, akusõbralikus
+  ajakavas.
+• Tundlikkus — Lõdvem, Tasakaalus või Range, et timmida, kui agaralt ta märgistab.
+Ainult seadmes — miski ei lahku su telefonist — ja kõik on igal ajal välja lülitatav.
+Märkus: jälgijate tuvastus on uus ja pole veel laialdaselt praktikas katsetatud. See võib jätta märkamata päris jälgija (valenegatiivne) või märgistada kahjutu seadme (valepositiivne) — võta seda kui kasulikku vihjet, mitte garantiid, ja ära toetu oma turvalisuses ainult sellele.
+
+PRIVAATNE JUBA DISAINILT
+Ei kontosid. Ei reklaame. Ei analüütikat. Ei andmete kogumist. Kõik toimub su seadmes —
+su Bluetooth-skannid ja liikumine ei lahku kunagi telefonist. Asukoht on vaikimisi väljas;
+lülita see sisse ja see jääb ligikaudseks ning seadmesse, kasutatuna ainult selleks, et
+lugeda eri kohti, kus jälgija sind taga ajab. nearly on tasuta ja avatud
+lähtekoodiga: https://github.com/fentas/nearly.fyi
+
+HEA TEADA
+nearly leiab asju Bluetoothi levialas (umbes tuba, korrus või parkla). See ei ole
+GPS-/pilvejälgija — see ei suuda silti üle linna leida nagu Find My võrk. See juhatab
+sind viimase otsa, signaali järgi.

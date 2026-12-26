@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "fyi.nearly.androidApp-release-4:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "fyi.nearly.androidApp-main-5:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "fyi.nearly.androidApp-release-4:/drawable_ic_nearly.xml.flat",
+        "source": "fyi.nearly.androidApp-main-5:/drawable/ic_nearly.xml"
+    },
+    {
+        "merged": "fyi.nearly.androidApp-release-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "fyi.nearly.androidApp-main-5:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "fyi.nearly.androidApp-release-4:/drawable_ic_launcher_background.xml.flat",
+        "source": "fyi.nearly.androidApp-main-5:/drawable/ic_launcher_background.xml"
+    }
+]

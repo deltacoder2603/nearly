@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nearly_ink">#FF000000</color>
+    <style name="Theme.Nearly" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/nearly_ink</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="android:windowSplashScreenBackground">@color/nearly_ink</item>
+    </style>
+</resources>

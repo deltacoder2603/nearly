@@ -1,0 +1,69 @@
+nearly turns your phone into a warm/cold pointer that walks you right to your lost
+Bluetooth things — keys with a tag, earbuds, a watch, a speaker, your car, almost
+anything that advertises Bluetooth.
+
+No map, no account, no setup. Just pick the device and follow the feel.
+
+HOW IT WORKS
+1. Calibrate — hold the phone flat to your chest. Your body shields the signal
+   from behind, which makes it directional.
+2. Sweep & walk — turn slowly until it's warmest, then walk forward. A big arrow
+   and a warm/cold colour guide every step.
+3. Pinpoint — up close, nearly celebrates the moment you find it.
+
+WHAT MAKES IT GOOD
+• A living map, not a fuzzy radar: walking and turning reveal the area around
+  you, tinted warm or cold by the measured signal — and the located device gets
+  a destination pin in the warmest zone.
+• One clear arrow that always matches the text guidance; if you stray, "warmer
+  this way" points you back to the strongest spot.
+• Right on top of it, it drops the guesswork and just says "it's right here".
+• Optional sound and vibration that quicken as you close in — each on its own toggle.
+• Light, dark or system theme — your call.
+
+KNOW YOUR DEVICES
+Tap any nearby device to open its panel — its live signal, whether its Bluetooth
+address is fixed or a rotating privacy one, and how long ago you first saw it.
+• "Identify this device" — nearly briefly connects to read its real name, maker and
+  model, turning an "unknown tracker" into "someone's earbuds".
+• Rename a device, and the name follows it even when it rotates its ID.
+• "Watch this device" — keep a closer eye on a specific device: nearly raises its
+  priority so it keeps re-finding it even as it rotates its ID and pings you
+  whenever it's nearby (handy for a suspected tracker). It stays pinned in your
+  list.
+• "Left-behind" — watch a thing (a tag on your keys, a bag, earbuds, even your
+  phone) and nearly buzzes you when it slips out of Bluetooth range, and again when
+  it's back — so you notice before you walk off without it. Stays pinned, works
+  in the background.
+• nearly stitches a rotating ID back into one device, so history and renames don't
+  reset every few minutes. On-device; you choose how long it's remembered.
+
+IS SOMETHING TRACKING YOU?
+Tap "Is something tracking you?" to scan for unwanted trackers travelling with
+you — an AirTag, Tile, SmartTag or Find My beacon someone may have slipped into
+your bag, coat or car. nearly also catches the trick the others miss: a tracker
+that rotates its Bluetooth ID to stay anonymous gives itself away by reappearing
+at the same close range, again and again — the un-correlation is the correlation.
+And because nearly is a finder, it doesn't just warn — it points you to it.
+• Remember across sessions — a tag that keeps showing up over the hours (and, if
+  you allow coarse location, across separate places) gets flagged.
+• Watch in the background — Off, Interval (a battery-friendly timer) or Continuous
+  (a live scan), so nearly keeps an eye out while it's closed and notifies you.
+• Sensitivity — Relaxed, Balanced or Strict, to tune how eagerly it flags.
+On-device only — nothing ever leaves your phone — and you can turn it all off any
+time.
+Heads-up: tracker detection is new and not yet widely field-tested. It can miss
+a real tracker or flag a harmless one — treat it as a helpful signal, not a
+guarantee, and don't rely on it alone for your safety.
+
+PRIVATE BY DESIGN
+No accounts. No ads. No analytics. No data collection. Everything happens on
+your device — your Bluetooth scans and motion sensing never leave the phone.
+Location is off by default; switch it on and it stays coarse and on-device, used
+only to count the distinct places a tracker follows you across.
+nearly is free and open source: https://github.com/fentas/nearly.fyi
+
+GOOD TO KNOW
+nearly finds things within Bluetooth range (roughly a room, a floor, or a parking
+lot). It's not a GPS/cloud tracker like a Find My network — it guides you the
+last stretch, by signal.

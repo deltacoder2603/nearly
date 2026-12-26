@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="AngularSignalFieldTest[jvm]" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:25:05.941Z" hostname="Srikants-MacBook-Air.local" time="0.005">
+  <properties/>
+  <testcase name="reset_clears_the_field[jvm]" classname="fyi.nearly.core.spatial.AngularSignalFieldTest" time="0.0"/>
+  <testcase name="barely_turning_gives_low_confidence[jvm]" classname="fyi.nearly.core.spatial.AngularSignalFieldTest" time="0.003"/>
+  <testcase name="finds_the_bearing_of_the_strongest_signal_as_you_turn[jvm]" classname="fyi.nearly.core.spatial.AngularSignalFieldTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

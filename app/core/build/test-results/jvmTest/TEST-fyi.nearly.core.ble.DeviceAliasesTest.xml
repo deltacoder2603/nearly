@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="DeviceAliasesTest[jvm]" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-26T08:24:58.916Z" hostname="Srikants-MacBook-Air.local" time="0.025">
+  <properties/>
+  <testcase name="empty_by_default[jvm]" classname="fyi.nearly.core.ble.DeviceAliasesTest" time="0.01"/>
+  <testcase name="set_then_read_then_clear[jvm]" classname="fyi.nearly.core.ble.DeviceAliasesTest" time="0.012"/>
+  <testcase name="survives_a_new_instance_on_the_same_store[jvm]" classname="fyi.nearly.core.ble.DeviceAliasesTest" time="0.001"/>
+  <testcase name="tabs_and_newlines_are_flattened_so_the_line_format_survives[jvm]" classname="fyi.nearly.core.ble.DeviceAliasesTest" time="0.0"/>
+  <testcase name="blank_id_is_ignored[jvm]" classname="fyi.nearly.core.ble.DeviceAliasesTest" time="0.0"/>
+  <testcase name="caps_the_map_newest_wins[jvm]" classname="fyi.nearly.core.ble.DeviceAliasesTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
